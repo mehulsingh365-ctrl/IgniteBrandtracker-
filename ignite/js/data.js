@@ -38,14 +38,32 @@
     });
   }
 
-  // Data is read straight from the GitHub repository, so every automatic update shows up
-  // within a few minutes, with no new Vercel deployment needed. If GitHub can't be reached,
+  // Data is read straight from the GitHub repository, so every update shows up as soon as
+  // it is committed, with no new Vercel deployment needed. We first ask GitHub for the
+  // latest commit and read the files at exactly that commit (those links are never served
+  // from an old cache). If that fails we read "main", and if GitHub can't be reached at all,
   // the copy that came with this site is used instead.
-  const REMOTE = "https://raw.githubusercontent.com/mehulsingh365-ctrl/IgniteBrandtracker-/main/ignite/";
+  const REPO = "mehulsingh365-ctrl/IgniteBrandtracker-";
+  let refPromise = null;
+  function latestRef() {
+    if (!refPromise) refPromise = (async () => {
+      try {
+        const ctl = new AbortController();
+        const timer = setTimeout(() => ctl.abort(), 4000);
+        const r = await fetch(`https://api.github.com/repos/${REPO}/commits/main`, { headers: { Accept: "application/vnd.github.sha" }, cache: "no-store", signal: ctl.signal });
+        clearTimeout(timer);
+        const sha = (await r.text()).trim();
+        if (r.ok && /^[0-9a-f]{40}$/.test(sha)) return sha;
+      } catch (e) { /* use main */ }
+      return "main";
+    })();
+    return refPromise;
+  }
   async function fetchText(path) {
-    const bust = "?t=" + Math.floor(Date.now() / 60000);
     try {
-      const r = await fetch(REMOTE + path + bust, { cache: "no-store" });
+      const ref = await latestRef();
+      const bust = ref === "main" ? "?t=" + Date.now() : "";
+      const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${ref}/ignite/${path}${bust}`, { cache: "no-store" });
       if (r.ok) return await r.text();
     } catch (e) { /* fall back to the local copy */ }
     const res = await fetch(path, { cache: "no-store" });
