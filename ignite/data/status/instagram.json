@@ -2,8 +2,8 @@
  "source": "Instagram",
  "engine": "manual",
  "schedule": "When updated by hand",
- "last_run": "2026-11-30T08:45:00Z",
+ "last_run": "2026-12-01T13:55:00Z",
  "ok": true,
- "items": 87,
- "message": "November posts from the 8 public profiles, collected 30 Nov"
+ "items": 113,
+ "message": "November posts from the 8 public profiles (no December posts yet), collected 1 Dec"
 }
