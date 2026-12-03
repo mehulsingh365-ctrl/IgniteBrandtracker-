@@ -30,6 +30,7 @@
         <a href="#working">What works</a>
         <a href="#tiktok">TikTok</a>
         <a href="#news">News</a>
+        <a href="#learn">Learning</a>
         <a href="#ideas" class="claude-only">Ideas</a>
       </nav>
       <a class="wordmark" href="#top" aria-label="Ignite home">
@@ -73,7 +74,7 @@
   <!-- Mobile menu -->
   <div class="mobile-menu" id="mobileMenu" hidden>
     <a href="#brief">Trends &amp; what to do</a><a href="#posts">Competitor posts</a><a href="#working">What's working</a><a href="#tiktok">TikTok now</a><a href="#health">Brand health</a>
-    <a href="#news">In the news</a><a href="#ideas" class="claude-only">Campaign ideas</a><a href="#calendar">Calendar</a><a href="#status">Data status</a>
+    <a href="#news">In the news</a><a href="#learn">Learning</a><a href="#ideas" class="claude-only">Campaign ideas</a><a href="#calendar">Calendar</a><a href="#status">Data status</a>
   </div>
 
   <main>
@@ -252,6 +253,41 @@
       <p class="source" id="newsSource"></p>
     </section>
 
+    <!-- Learning -->
+    <section class="section section--soft" id="learn">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Industry learning</p>
+          <h2 class="section__title">Learning: what's moving in skincare</h2>
+          <p class="learn__intro">A live reading list on dermatology, skincare and the wider beauty industry: partnerships, innovation, new launches, market trends and regulation. Each article is sorted by type, with the key terms explained in plain English.</p>
+          <p class="fresh" id="learnFresh"></p>
+        </div>
+      </div>
+      <p class="sowhat" id="learnSowhat"></p>
+      <div class="notice" id="learnNotice" hidden>
+        <p><strong>Collecting the first articles.</strong> The learning feed updates itself every 3 hours from public news and beauty trade press. The first articles appear after its first run.</p>
+      </div>
+      <div class="learn" id="learnBody">
+        <div class="learn__side">
+          <h3 class="block-title">At a glance <button class="info" data-tip="How many articles of each type were published in the last 14 days, across all sources. Click a type to see its articles.">i</button></h3>
+          <div id="learnGlance" class="learn__glance"></div>
+          <h3 class="block-title learn__terms-title">Key terms explained <button class="info" data-tip="The terms that come up most in the last 30 days of articles, with a short explanation. Click a term to see the articles that mention it.">i</button></h3>
+          <div id="learnTerms" class="learn__terms"></div>
+        </div>
+        <div>
+          <div class="news__head">
+            <h3 class="block-title">Latest articles</h3>
+          </div>
+          <div class="chip-row chip-row--tight" id="learnChips"></div>
+          <p class="learn__filter" id="learnFilter" hidden></p>
+          <div id="learnList" class="news__list"></div>
+          <button class="link-more" id="learnMore" hidden>Show more articles</button>
+        </div>
+      </div>
+      <p class="source" id="learnSource"></p>
+    </section>
+
+
 
     <!-- Campaign starters -->
     <section class="section section--ideas claude-only" id="ideas">
@@ -287,7 +323,7 @@
         </div>
       </div>
       <div id="statusTable"></div>
-      <p class="source">YouTube, News and Brand interest update automatically on GitHub, with no computer needed. TikTok is shown live by TikTok. This page checks for new data every 10 minutes.</p>
+      <p class="source">YouTube, News, Brand interest and the Learning feed update automatically on GitHub, with no computer needed. TikTok is shown live by TikTok. This page checks for new data every 10 minutes.</p>
     </section>
   </main>
 
@@ -300,7 +336,7 @@
       </div>
       <div>
         <p class="footer__head">Sections</p>
-        <a href="#brief">Trends &amp; what to do</a><a href="#posts">Competitor posts</a><a href="#tiktok">TikTok now</a><a href="#news">In the news</a><a href="#calendar">Calendar</a>
+        <a href="#brief">Trends &amp; what to do</a><a href="#posts">Competitor posts</a><a href="#tiktok">TikTok now</a><a href="#news">In the news</a><a href="#learn">Learning</a><a href="#calendar">Calendar</a>
       </div>
     </div>
     <details class="footer__how" id="method">

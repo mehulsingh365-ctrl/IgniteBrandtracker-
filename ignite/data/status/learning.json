@@ -1,0 +1,9 @@
+{
+ "source": "Learning feed",
+ "engine": "cloud",
+ "schedule": "Every 3 hours",
+ "last_run": "",
+ "ok": null,
+ "items": 0,
+ "message": "Waiting for the first run"
+}

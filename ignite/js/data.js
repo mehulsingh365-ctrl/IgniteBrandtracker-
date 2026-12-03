@@ -90,9 +90,9 @@
   //   posts/<platform>.csv  ← Instagram/TikTok (browser run), YouTube (cloud, every 2h)
   //   news.csv              ← Google News (cloud, every 2h)
   //   status/<source>.json  ← when each source last updated, and whether it worked
-  const TABS = ["accounts", "insights", "calendar", "keywords", "hashtags", "listening", "news", "interest"];
+  const TABS = ["accounts", "insights", "calendar", "keywords", "hashtags", "listening", "news", "interest", "learning"];
   const PLATFORMS = ["instagram", "youtube"];  // TikTok is shown as live TikTok feeds instead
-  const SOURCES = ["youtube", "news", "instagram", "tiktok", "interest"];
+  const SOURCES = ["youtube", "news", "instagram", "tiktok", "interest", "learning"];
 
   async function loadJSON(url) {
     try { return JSON.parse(await fetchText(url)); } catch (e) { return null; }
@@ -142,11 +142,12 @@
   }
 
   window.loadPulseData = async function () {
-    const [tabs, posts, status, hist] = await Promise.all([
+    const [tabs, posts, status, hist, glossary] = await Promise.all([
       Promise.all(TABS.map(t => loadTab(t))),
       Promise.all(PLATFORMS.map(p => loadTab(`posts/${p}`))),
       Promise.all(SOURCES.map(s => loadJSON(`data/status/${s}.json`))),
-      loadTab("history/weekly")
+      loadTab("history/weekly"),
+      loadJSON("data/learning_glossary.json")
     ]);
     const data = { kpis: [], products: [] };
     TABS.forEach((t, i) => { data[t] = tabs[i].rows; });
@@ -154,7 +155,8 @@
     data.accounts = data.accounts.filter(a => a.platform !== "TikTok");  // TikTok counts are shown live by TikTok
     // Google News feed links ("/rss/articles/") are meant for feed readers and can show a
     // "We're sorry" page in a browser. The normal web link opens the article itself.
-    data.news.forEach(n => { if (n.link) n.link = n.link.replace("news.google.com/rss/articles/", "news.google.com/articles/"); });
+    [data.news, data.learning].forEach(list => list.forEach(n => { if (n.link) n.link = n.link.replace("news.google.com/rss/articles/", "news.google.com/articles/"); }));
+    data.glossary = (glossary && glossary.terms) || [];
     data.calendar = buildCalendar(data.calendar);
     data.competitor_posts = posts.flatMap(r => r.rows);
     data.status = {};

@@ -7,7 +7,8 @@
   const FOCUS = CFG.focusBrand;
   const $ = id => document.getElementById(id);
   const state = { market: "All", category: "All", platform: "All", sentiment: "All", view: null, creator: "All",
-    period: "30", from: "", to: "", sort: "newest", showAll: false, newsBrand: "All" };
+    period: "30", from: "", to: "", sort: "newest", showAll: false, newsBrand: "All",
+    learnCat: "All", learnTerm: "", learnShow: 15 };
   const PLATFORMS = ["All", "Instagram", "YouTube"];  // TikTok has its own live section below
   const CREATORS = ["All", "Dermatologist", "Creator", "Brand"];
   const creatorType = p => p.creator_type || (/dermatolog|\bderms?\b|doctor|\bdr\.?\s/i.test(p.topic + " " + p.summary) ? "Dermatologist" : /@[\w.]+|creator|influencer|testimonial|her daughter|real[- ]people/i.test(p.topic + " " + p.summary) ? "Creator" : "Brand");
@@ -567,11 +568,89 @@
     $("newsSource").textContent = `Source: Google News, Bing News and beauty trade press (Cosmetics Business, CosmeticsDesign-Europe, WWD, Premium Beauty News), in English and French. Headlines link to the original article. Collected automatically about every hour. An article counts for a brand when it names the brand.`;
   }
 
+  /* ---------- render: learning (industry news, sorted by type, with key terms explained) ---------- */
+  const LEARN_TYPES = [
+    ["Partnerships & deals", "Who is buying, investing in or teaming up with whom", "#2f5d8a"],
+    ["Innovation & science", "New research, ingredients and technology", "#2e7d5b"],
+    ["New launches", "Products and ranges arriving on the market", "#a57a2a"],
+    ["Market & trends", "Sales, growth and shifts in what shoppers want", "#7a4e9c"],
+    ["Regulation & safety", "Rules, bans and safety issues that can force change", "#b54848"],
+    ["Insights & explainers", "Expert takes and explainers worth reading", "#767676"]
+  ];
+  const learnColor = c => (LEARN_TYPES.find(t => t[0] === c) || [, , "#767676"])[2];
+  const daysAgoISO = n => { const d = new Date(); d.setDate(d.getDate() - n); return localISO(d); };
+  function renderLearning() {
+    const all = (DATA.learning || []).filter(a => a.title).sort((a, b) => `${b.date} ${b.time}`.localeCompare(`${a.date} ${a.time}`));
+    const none = !all.length;
+    $("learnNotice").hidden = !none; $("learnBody").hidden = none;
+    $("learnFresh").textContent = fresh(["learning"]) ? `Updated ${relTime(DATA.status.learning.last_run)}` : "";
+    if (none) { $("learnSowhat").innerHTML = ""; $("learnSource").textContent = ""; return; }
+    const tagsOf = a => String(a.tags || "").split("|").filter(Boolean);
+    const gloss = Object.fromEntries((DATA.glossary || []).map(t => [t.name, t]));
+    const d14 = daysAgoISO(13), d28 = daysAgoISO(27), d30 = daysAgoISO(29);
+    const last14 = all.filter(a => a.date >= d14), prev14 = all.filter(a => a.date >= d28 && a.date < d14);
+
+    // At a glance: articles per type in the last 14 days
+    const typeCount = list => Object.fromEntries(LEARN_TYPES.map(([t]) => [t, list.filter(a => (a.category || "Insights & explainers") === t).length]));
+    const c14 = typeCount(last14);
+    $("learnGlance").innerHTML = LEARN_TYPES.map(([t, desc, col]) => `
+      <button class="learn__type" data-learncat="${esc(t)}" aria-pressed="${state.learnCat === t}">
+        <span class="learn__type-n" style="color:${col}">${c14[t]}</span>
+        <span><strong>${esc(t)}</strong><small>${esc(desc)}</small></span>
+      </button>`).join("");
+
+    // Key terms: most-mentioned in the last 30 days (companies listed separately)
+    const termCount = list => { const m = {}; list.forEach(a => tagsOf(a).forEach(t => { m[t] = (m[t] || 0) + 1; })); return m; };
+    const t30 = termCount(all.filter(a => a.date >= d30)), t14 = termCount(last14), tp = termCount(prev14);
+    const ranked = Object.entries(t30).filter(([t]) => gloss[t]).sort((a, b) => b[1] - a[1]);
+    const concepts = ranked.filter(([t]) => gloss[t].kind !== "company").slice(0, 6);
+    const companies = ranked.filter(([t]) => gloss[t].kind === "company").slice(0, 8);
+    const trend = t => { const a = t14[t] || 0, b = tp[t] || 0; return a > b ? `<span class="delta delta--up">▲ ${a - b} vs the 2 weeks before</span>` : ""; };
+    $("learnTerms").innerHTML = (concepts.length ? concepts.map(([t, n]) => `
+      <button class="learn__term" data-learnterm="${esc(t)}" aria-pressed="${state.learnTerm === t}">
+        <span class="learn__term-head"><strong>${esc(t)}</strong><small>${n} article${n > 1 ? "s" : ""}</small></span>
+        <span class="learn__term-def">${esc(gloss[t].def)}</span>${trend(t)}
+      </button>`).join("") : `<p class="muted small">Key terms appear here as articles come in.</p>`)
+      + (companies.length ? `<h4 class="learn__subhead">Companies in the news</h4><div class="learn__cos">${companies.map(([t, n]) =>
+        `<button class="learn__co" data-learnterm="${esc(t)}" data-tip="${esc(gloss[t].def)}" aria-pressed="${state.learnTerm === t}">${esc(t)} <small>${n}</small></button>`).join("")}</div>` : "");
+
+    // So what: one plain sentence from the counts
+    const topType = Object.entries(c14).sort((a, b) => b[1] - a[1])[0];
+    const topTerm = Object.entries(t14).filter(([t]) => gloss[t] && gloss[t].kind !== "company").sort((a, b) => b[1] - a[1])[0];
+    $("learnSowhat").innerHTML = last14.length
+      ? `<strong>${last14.length}</strong> industry articles in the last 14 days, most of them about <strong>${esc(topType[0].toLowerCase())}</strong> (${topType[1]}).`
+        + (topTerm ? ` The most-discussed topic is <strong>${esc(topTerm[0])}</strong> (${topTerm[1]} article${topTerm[1] > 1 ? "s" : ""}).` : "")
+      : `No new industry articles in the last 14 days; showing the most recent ones collected.`;
+
+    // Type chips (all collected articles)
+    const cAll = typeCount(all);
+    const types = [["All", all.length], ...LEARN_TYPES.map(([t]) => [t, cAll[t]]).filter(([, n]) => n)];
+    if (!types.some(([t]) => t === state.learnCat)) state.learnCat = "All";
+    $("learnChips").innerHTML = types.map(([t, n]) => `<button data-learncat="${esc(t)}" aria-pressed="${t === state.learnCat}">${t === "All" ? "All types" : esc(t)} <small>${n}</small></button>`).join("");
+
+    const list = all.filter(a => (state.learnCat === "All" || (a.category || "Insights & explainers") === state.learnCat)
+      && (!state.learnTerm || tagsOf(a).includes(state.learnTerm)));
+    $("learnFilter").hidden = !state.learnTerm;
+    $("learnFilter").innerHTML = state.learnTerm ? `Showing articles that mention <strong>${esc(state.learnTerm)}</strong> · <button class="link-btn" data-learnterm="">Show all</button>` : "";
+    const shown = list.slice(0, state.learnShow);
+    $("learnList").innerHTML = shown.length ? shown.map(a => `
+      <article class="news__item learn__item">
+        <span class="news__meta"><span class="learn__badge" style="color:${learnColor(a.category)};border-color:${learnColor(a.category)}">${esc(a.category || "Insights & explainers")}</span>${esc(a.source || "News")} · ${dateFmt(a.date)}${a.language === "fr" ? " · FR" : ""}</span>
+        <a class="news__title" href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a>
+        ${a.snippet ? `<p class="learn__snippet">${esc(a.snippet)}</p>` : ""}
+        ${tagsOf(a).length ? `<span class="learn__tags">${tagsOf(a).map(t => `<button data-learnterm="${esc(t)}"${gloss[t] ? ` data-tip="${esc(gloss[t].def)}"` : ""}>${esc(t)}</button>`).join("")}</span>` : ""}
+      </article>`).join("") : `<div class="empty">No articles of this type yet.</div>`;
+    $("learnMore").hidden = list.length <= shown.length;
+    $("learnMore").textContent = `Show more articles (${list.length - shown.length} more)`;
+    const first = all[all.length - 1].date;
+    $("learnSource").textContent = `Source: beauty trade press (Cosmetics Business, CosmeticsDesign-Europe, WWD Beauty, Premium Beauty News), Bing News and Google News, in English and French; ${all.length} articles since ${longDate(first)}. Collected automatically every 3 hours. Types and key terms are assigned with fixed word rules (no AI), so check the article itself before quoting it. Headlines link to the original article.`;
+  }
+
   /* ---------- render: data status ---------- */
-  const SOURCE_ORDER = ["youtube", "news", "interest", "instagram", "tiktok"];
+  const SOURCE_ORDER = ["youtube", "news", "learning", "interest", "instagram", "tiktok"];
   function renderStatus() {
     const el = $("statusTable"); if (!el) return;
-    const lateAfter = st => (/hour/.test(st.schedule) ? 6 : /Twice/.test(st.schedule) ? 30 : 50) * 3600000;  // "Once a day" → late after 50 h
+    const lateAfter = st => (/3 hours/.test(st.schedule) ? 12 : /hour/.test(st.schedule) ? 6 : /Twice/.test(st.schedule) ? 30 : 50) * 3600000;  // "Once a day" → late after 50 h
     const ENGINE = { cloud: "Automatic · runs on GitHub, no computer needed", manual: "Updated by hand", embed: "Shown live by TikTok on this page" };
     const rows = SOURCE_ORDER.map(k => DATA.status[k]).filter(Boolean).map(st => {
       const age = st.last_run ? Date.now() - new Date(st.last_run).getTime() : null;
@@ -690,7 +769,7 @@
     const v = view();
     const insight = PulseInsights.generate(DATA, v);
     renderFilters(); renderPosts(v); renderBrief(insight); renderHealth(insight);
-    renderWorking(v); renderCalendar(); renderNews(v); renderStatus();
+    renderWorking(v); renderCalendar(); renderNews(v); renderLearning(); renderStatus();
     $("postsFresh").textContent = fresh(["instagram", "youtube"]) ? `Updated: ${fresh(["instagram", "youtube"])}` : "";
     $("healthFresh").textContent = fresh(["instagram"]) ? `Followers updated: ${fresh(["instagram"])}` : "";
     $("newsFresh").textContent = fresh(["news"]) ? `Updated ${relTime(DATA.status.news.last_run)}` : "";
@@ -714,8 +793,10 @@
     });
 
     document.addEventListener("click", e => {
-      const t = e.target.closest("[data-newsbrand],[data-period],[data-creator],[data-askabout],[data-note],[data-view],[data-platform],[data-sentiment],[data-market],[data-quick],[data-post],[data-searchbtn],[data-pop],[data-post-open],[data-href]");
+      const t = e.target.closest("[data-learncat],[data-learnterm],[data-newsbrand],[data-period],[data-creator],[data-askabout],[data-note],[data-view],[data-platform],[data-sentiment],[data-market],[data-quick],[data-post],[data-searchbtn],[data-pop],[data-post-open],[data-href]");
       if (!t) return;
+      if (t.dataset.learncat) { state.learnCat = state.learnCat === t.dataset.learncat && t.closest("#learnGlance") ? "All" : t.dataset.learncat; state.learnShow = 15; renderLearning(); if (t.closest("#learnGlance")) $("learnChips").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
+      if (t.dataset.learnterm != null) { state.learnTerm = state.learnTerm === t.dataset.learnterm ? "" : t.dataset.learnterm; state.learnShow = 15; renderLearning(); if (state.learnTerm) $("learnChips").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
       if (t.dataset.newsbrand) { state.newsBrand = t.dataset.newsbrand; renderNews(view()); return; }
       if (t.dataset.period) { state.period = t.dataset.period; state.showAll = false; render(); return; }
       if (t.dataset.creator) { state.creator = t.dataset.creator; renderPosts(view()); return; }
@@ -748,6 +829,7 @@
     const setHH = () => document.documentElement.style.setProperty("--hh", document.querySelector(".header").offsetHeight + "px");
     setHH(); window.addEventListener("resize", setHH);
     $("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderPosts(view()); });
+    $("learnMore").addEventListener("click", () => { state.learnShow += 15; renderLearning(); });
     $("showAllBtn").addEventListener("click", () => { state.showAll = !state.showAll; renderPosts(view()); if (!state.showAll) $("posts").scrollIntoView(); });
     // Live site shows real posts by default; the Claude preview (which blocks outside content) shows tiles.
     document.addEventListener("pulse:env", e => { if (!state.view) { state.view = e.detail.claude ? "tiles" : "creatives"; renderPosts(view()); } });
