@@ -35,12 +35,27 @@ CONTEXT = ["skin", "derm", "cosmet", "beauty", "beaute", "sunscreen", "spf", "se
 NOISE = [r"\bdeals?\b.*\b(today|now|week)", r"\bbest\b.*\b(deals|to buy|on amazon)", r"\b\d+\s?% off\b", r"\bcoupon",
          r"\bpromo code", r"\bblack friday\b", r"\bcyber monday\b", r"\bprime day\b", r"\bon sale\b", r"\bbon plan",
          r"\bsoldes\b", r"\bcode promo", r"^i tried\b", r"\bhoroscope", r"\brecipe\b", r"\bshop (the|our)\b",
-         r"\bgift guide\b", r"\bstocking stuffers?\b", r"\bdupe(s)? for\b", r"\bunder \$\d+", r"\bmoins de \d+ ?(euros|€)"]
+         r"\bgift guide\b", r"\bstocking stuffers?\b", r"\bdupe(s)? for\b", r"\bunder \$\d+", r"\bmoins de \d+ ?(euros|€)",
+         # paid market-research press releases ("market to reach $X by 2035")
+         r"\bmarket (size|share|report|forecast|analysis|research|outlook|insights?)\b", r"\bmarket to (reach|hit|grow|surpass|witness)",
+         r"\b(forecast|outlook|growth) (to|till|through|until) 20[3-4]\d", r"\bto 20[3-4]\d\b", r"\bby 20[3-4]\d\b", r"\bcagr\b",
+         r"\bjusqu.(en|à) 20[3-4]\d",
+         # gift lists, listicles and stock tips
+         r"(à|a) offrir\b", r"\bcoffrets?\b", r"\bid[eé]es? cadeaux?", r"\bgifts? (for|under|ideas)\b", r"\beditors? (love|recommend|picks?)",
+         r"^(the )?(\d+ )?best\b", r"\btop \d+\b.*\b(products|brands|picks|buys)\b", r"\bwe tested\b", r"\bwould be worth\b",
+         r"\bstocks? to (buy|watch)", r"\bprice target", r"\b(buy|sell|hold) rating"]
+
+# Sources that mostly publish paid market-research releases or company blogs
+BLOCK_SOURCES = ["indexbox", "openpr", "ein presswire", "einpresswire", "fortune business insights", "perfectcorp", "newsbreak",
+                 "market research future", "marketsandmarkets", "grand view research", "precedence research", "towards healthcare",
+                 "data bridge", "custom market insights", "market.us", "coherent market", "persistence market", "allied market",
+                 "the business research company", "openpr.com", "barchart"]
+PER_SOURCE_MAX = 15  # keep the feed varied (beauty trade press may keep up to 80)
 
 # Article types, checked in this order; the first that matches wins
 CATEGORIES = [
     ("Partnerships & deals", [r"\bacqui", r"\bmerger", r"\bmerges?\b", r"\btakeover", r"\bpartner", r"\bcollab", r"\bteams? up",
-                              r"\bjoint venture", r"\bstake\b", r"\binvest(s|ed|ment|ments|or|ors)\b", r"\bfunding", r"\braised?\b.*\b(million|billion|funding|round)", r"\bdeal\b",
+                              r"\bjoint venture", r"\btie[- ]?up", r"\bstake\b", r"\binvest(s|ed|ment|ments|or|ors)\b", r"\bfunding", r"\braised?\b.*\b(million|billion|funding|round)", r"\bdeal\b",
                               r"\blicens", r"\bbuys?\b", r"\bsells?\b.*\b(brand|business|unit)", r"\bdivest",
                               r"\brach[eè]t", r"\brachat", r"\bpartenari", r"\bs.associe", r"\bcession", r"\balliance"]),
     ("Regulation & safety", [r"\bregulat", r"\bban(s|ned)?\b", r"\bfda\b", r"\bsccs\b", r"\bmocra\b", r"\brecall", r"\blawsuit",
@@ -73,11 +88,13 @@ def load_glossary():
     return out
 
 
-def classify(text):
-    t = " " + text.lower() + " "
-    for name, pats in CATEGORIES:
-        if any(re.search(p, t) for p in pats):
-            return name
+def classify(title, snippet=""):
+    """Type from the headline first; the summary is used only when the headline gives no clue."""
+    for text in (title, title + " " + snippet):
+        t = " " + text.lower() + " "
+        for name, pats in CATEGORIES:
+            if any(re.search(p, t) for p in pats):
+                return name
     return OTHER
 
 
@@ -86,7 +103,9 @@ def tags_for(text, glossary):
     return [name for name, pats in glossary if any(p.search(t) for p in pats)][:5]
 
 
-def relevant(text):
+def relevant(text, source=""):
+    if any(b in norm(source) for b in (norm(x) for x in BLOCK_SOURCES)):
+        return False
     t = " " + norm(text) + " "
     if not any(w in t for w in CONTEXT):
         return False
@@ -116,6 +135,10 @@ def main():
     if os.path.exists(OUT):
         with open(OUT, newline="", encoding="utf-8") as f:
             existing = list(csv.DictReader(f))
+    # Re-check saved articles with today's rules, so rule changes also clean up older rows
+    existing = [dict(r, category=classify(r["title"], r.get("snippet", "")),
+                     tags="|".join(tags_for(r["title"] + " " + r.get("snippet", ""), glossary)))
+                for r in existing if relevant(r["title"] + " " + r.get("snippet", ""), r.get("source", ""))]
     seen = {norm(r["title"])[:70] for r in existing}
     recent = datetime.now(PARIS) - timedelta(days=21)
     counts = {"google": 0, "bing": 0, "trade": 0}
@@ -127,11 +150,11 @@ def main():
             return
         key = norm(it["title"])[:70]
         text = it["title"] + " " + it.get("desc", "")
-        if key in seen or not relevant(text):
+        if key in seen or not relevant(text, it["source"]):
             return
         seen.add(key)
         existing.append({"date": it["dt"].date().isoformat(), "time": it["dt"].strftime("%H:%M"),
-                         "category": classify(it["title"] + " " + snippet_of(it)), "tags": "|".join(tags_for(text, glossary)),
+                         "category": classify(it["title"], snippet_of(it)), "tags": "|".join(tags_for(text, glossary)),
                          "title": it["title"], "snippet": snippet_of(it), "source": it["source"],
                          "language": "fr" if looks_french(text) else "en", "link": it["link"]})
         counts[kind] += 1
@@ -167,7 +190,14 @@ def main():
                 add(it, "google")
 
     cutoff = (datetime.now(PARIS) - timedelta(days=KEEP_DAYS)).date().isoformat()
-    rows = sorted([r for r in existing if r["date"] >= cutoff], key=lambda r: (r["date"], r["time"]), reverse=True)[:MAX_ROWS]
+    rows, per_source = [], {}
+    for r in sorted([r for r in existing if r["date"] >= cutoff], key=lambda r: (r["date"], r["time"]), reverse=True):
+        src = norm(r.get("source", ""))
+        per_source[src] = per_source.get(src, 0) + 1
+        trade = any(norm(name) in src for name, _ in TRADE_FEEDS) or src in ("cosmetics business", "personal care insights", "cosmetics toiletries", "beautymatter", "happi", "the business of fashion")
+        if per_source[src] <= (80 if trade else PER_SOURCE_MAX):
+            rows.append(r)
+    rows = rows[:MAX_ROWS]
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
