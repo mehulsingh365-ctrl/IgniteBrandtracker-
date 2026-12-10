@@ -1,5 +1,5 @@
 {
- "_note": "Ignite Product Library. One entry per product. Edit or add entries here; the page updates itself. Fields: brand, range, name (official French name), name_en (plain English), category, concerns, ingredients [{name, what_it_does}], usp, claims, who_for, facts {texture, sizes, refill, tested, how_to_use, other}, to_verify (fields not confirmed on the official page), source (official page), checked (date read).",
+ "_note": "Ignite Product Library. One entry per product. Edit or add entries here; the page updates itself. Fields: brand, range, name (official French name), name_en (plain English), category, concerns, ingredients [{name, what_it_does}], usp, claims, who_for, facts {texture, sizes, refill, tested, how_to_use, other}, to_verify (fields not confirmed on the official page), source (official page), checked (date read). image: product photo URL (official vichy.fr packshot, shown with the manager's permission for team reference) or a file path such as images/products/<id>.jpg.",
  "source_site": "vichy.fr (France)",
  "checked": "2026-12-10",
  "products": [
@@ -48,7 +48,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/serum-booster-mineral89",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/mineral-89---booster/minral-89-daily-booster-new.png"
   },
   {
    "id": "mineral-89-72h-cream",
@@ -103,7 +104,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/creme-boost-d-hydratation-72h-mineral-89",
    "checked": "2026-12-10",
-   "format": "Moisturiser"
+   "format": "Moisturiser",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/mineral-89-72h-moisture-boosting-cream/72h-moisture-boosting-cream.png"
   },
   {
    "id": "mineral-89-matte-sorbet",
@@ -159,7 +161,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/mineral-89---48h-moisture-matte-sorbet-tube-cream",
    "checked": "2026-12-10",
-   "format": "Moisturiser"
+   "format": "Moisturiser",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/sorbet-48h/moisture-matte-sorbet.png"
   },
   {
    "id": "mineral-89-eye-gel",
@@ -202,7 +205,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/mineral89-gel-yeux",
    "checked": "2026-12-10",
-   "format": "Eye care"
+   "format": "Eye care",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/m89/vichy_m89_yeux.jpg"
   },
   {
    "id": "mineral-89-spf50-fluid",
@@ -249,7 +253,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/fluide-quotidien-boost-d-39-hydratation-72h-spf-50-mineral-89",
    "checked": "2026-12-10",
-   "format": "Moisturiser with SPF"
+   "format": "Moisturiser with SPF",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/m89/mineral-89-72h-moisture-boosting-daily-fluid-spf50-plus/vichy-website-pdp-m89-spf-3337875895781-mosaic-main-image.png"
   },
   {
    "id": "mineral-89-night-cream",
@@ -288,7 +293,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/peau-seche/mineral-89-moisture-recovery-night-cream",
    "checked": "2026-12-10",
-   "format": "Night cream"
+   "format": "Night cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/mineral-89-moisture-recovery-night-cream/minral-89-night-recovery-cream.png"
   },
   {
    "id": "liftactiv-cs16-serum",
@@ -343,7 +349,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-collagen-specialist-16-bonding-serum",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/liftactiv-collagen-specialist-16-bonding-serum/vichy-liftactiv-collagen16-serum-website-pdp-brief-mosaic-1.png"
   },
   {
    "id": "liftactiv-cs16-day-cream",
@@ -394,7 +401,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/signes-de-l-age/liftactiv-collagen-specialist-16-day-cream",
    "checked": "2026-12-10",
-   "format": "Day cream"
+   "format": "Day cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/collagen-16-cream/collagen-specialist-16-jour-opera.png"
   },
   {
    "id": "liftactiv-vitamin-c-serum",
@@ -438,7 +446,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-vitaminc-serum-20ml",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/liftactiv-vit-c-serum/new-vit-c-serum/vichy-liftactiv-vitamin-c-website-pdp-mosaic-1.png"
   },
   {
    "id": "liftactiv-b3-serum",
@@ -483,7 +492,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-serum-b3-anti-taches",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/dark-spot-serum/packshot1.png"
   },
   {
    "id": "liftactiv-b3-retinol-night",
@@ -523,7 +533,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-creme-b3-anti-taches-nuit-au-retinol-pur",
    "checked": "2026-12-10",
-   "format": "Night cream"
+   "format": "Night cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/liftactiv---night-cream-with-pure-retinol/night-cream-b3-retinol.png"
   },
   {
    "id": "liftactiv-ha-filler-serum",
@@ -566,7 +577,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-ha-epidermic-filler-serum",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/liftactif-ha-serum/liftactiv-hyaluronic-specialist-ha.png"
   },
   {
    "id": "neovadiol-longevity-cream",
@@ -612,7 +624,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-longevity-revolumizing-cream",
    "checked": "2026-12-10",
-   "format": "Day cream"
+   "format": "Day cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/master/dmi_content/products/skincare/menopause/longevity-revolumizing-cream/pdp/vichy-neovadiol-longevity-cream-website-pdp-brief-mosaic-1.jpg"
   },
   {
    "id": "neovadiol-meno5-bi-serum",
@@ -668,7 +681,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/menopause/neovadiol-meno5-bi-serum-peri-et-post-menopause",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/neovadiol/vichy_neovadiol_serum.jpg"
   },
   {
    "id": "neovadiol-peri-day-cream",
@@ -714,7 +728,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-peri-menopause-creme-jour-redensifiante-liftante-peaux-normales-a-mixtes-50ml",
    "checked": "2026-12-10",
-   "format": "Day cream"
+   "format": "Day cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/neovadiol/vichy_neovadiol_redensifying_day_cream.jpg"
   },
   {
    "id": "neovadiol-post-day-cream",
@@ -760,7 +775,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-post-menopause-creme-jour-relipidante-anti-relachement",
    "checked": "2026-12-10",
-   "format": "Day cream"
+   "format": "Day cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/neovadiol/vichy_neovadiol_replenishing_day_cream.jpg"
   },
   {
    "id": "neovadiol-rose-platinium",
@@ -794,7 +810,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-rose-platinium",
    "checked": "2026-12-10",
-   "format": "Day cream"
+   "format": "Day cream",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/neovadiol/vichy_neovadiol_rose_platinium.jpg"
   },
   {
    "id": "normaderm-cleansing-gel",
@@ -835,7 +852,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur",
    "checked": "2026-12-10",
-   "format": "Cleanser"
+   "format": "Cleanser",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/other-products/normaderm-deep-cleansing-purifying-gel/intensive-purifying-cleanser.png"
   },
   {
    "id": "normaderm-probio-bha-serum",
@@ -879,7 +897,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/acne/normaderm-serum-probio-bha-anti-imperfections",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/normaderm-probio-bha/normaderm-anti-imperfections-serum-pack1.jpg"
   },
   {
    "id": "normaderm-sos-sulfur-paste",
@@ -922,7 +941,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/normaderm-s-o-s-pate-anti-boutons-au-soufre",
    "checked": "2026-12-10",
-   "format": "Spot treatment"
+   "format": "Spot treatment",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/normaderm/sos-pate/main-packshot.jpg"
   },
   {
    "id": "normaderm-double-correction",
@@ -960,7 +980,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/soin-double-correction-normaderm-phytosolution",
    "checked": "2026-12-10",
-   "format": "Moisturiser"
+   "format": "Moisturiser",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/skincare/normaderm-phytosolution/normaderm-phytosolution-pack1.jpg"
   },
   {
    "id": "normaderm-3-in-1",
@@ -1002,7 +1023,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-3-en-1-nettoyant-exfoliant-masque",
    "checked": "2026-12-10",
-   "format": "Cleanser / scrub / mask"
+   "format": "Cleanser / scrub / mask",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/normaderm/new-images/image-1.png"
   },
   {
    "id": "aqualia-serum",
@@ -1049,7 +1071,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/aqualia-thermal-serum-rehydratant",
    "checked": "2026-12-10",
-   "format": "Serum"
+   "format": "Serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/aqualia/vichy_aqualia_thermal_serum.png"
   },
   {
    "id": "aqualia-rich-cream",
@@ -1093,7 +1116,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/aqualia-thermal-creme-rehydratante-riche",
    "checked": "2026-12-10",
-   "format": "Moisturiser"
+   "format": "Moisturiser",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/aqualia/vichy_aqualia_thermal_creme_riche.png"
   },
   {
    "id": "purete-thermale-micellar",
@@ -1134,7 +1158,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/eaux-micellaires-et-demaquillants/peau-seche/purete-thermale-eau-micellaire-minerale-peaux-sensibles",
    "checked": "2026-12-10",
-   "format": "Cleanser / make-up remover"
+   "format": "Cleanser / make-up remover",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/purete-thermale/purete-thermale-fresh-cleansing-gel-fr/micellar-water.png"
   },
   {
    "id": "purete-thermale-3-in-1",
@@ -1173,7 +1198,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/eaux-micellaires-et-demaquillants/peau-seche/purete-thermale-nettoyant-peaux-sensibles-3-en-1",
    "checked": "2026-12-10",
-   "format": "Cleanser / make-up remover"
+   "format": "Cleanser / make-up remover",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/purete-thermale/3in1-one-step-cleanser.png"
   },
   {
    "id": "capital-soleil-uv-age-daily",
@@ -1222,7 +1248,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-uv-age-daily",
    "checked": "2026-12-10",
-   "format": "Sunscreen (face)"
+   "format": "Sunscreen (face)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/suncare/capital-soleil---uv-age/vichy_capital_soleil_anti_age_daily.jpg"
   },
   {
    "id": "capital-soleil-uv-aqua",
@@ -1266,7 +1293,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-invisible-fluid",
    "checked": "2026-12-10",
-   "format": "Sunscreen (face)"
+   "format": "Sunscreen (face)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/suncare/capital-soleil-invisible-fluid/vichy-capital-soleil-uv-aqua-hydrated-invisible-fluid-50ml-3337875940252-atf-mrhi-2-(1).png"
   },
   {
    "id": "capital-soleil-uv-clear",
@@ -1308,7 +1336,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-uv-clear",
    "checked": "2026-12-10",
-   "format": "Sunscreen (face)"
+   "format": "Sunscreen (face)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/capital-soleil/capital-soleil---uv-clear/image-2023-10-12-11-10-55-678.png"
   },
   {
    "id": "capital-soleil-tinted-dark-spot",
@@ -1348,7 +1377,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-soin-anti-taches-teinte-3-en-1-spf50",
    "checked": "2026-12-10",
-   "format": "Sunscreen (face, tinted)"
+   "format": "Sunscreen (face, tinted)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/capital-soleil/soin-anti-tache-teinte-3-en-1-spf50/f7966154b4ea8975f86dac5e432285969f133db3.png"
   },
   {
    "id": "capital-soleil-hydrating-water-spf50",
@@ -1391,7 +1421,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-corps/capital-soleil-eau-de-protection-solaire-hydratante-spf50",
    "checked": "2026-12-10",
-   "format": "Sunscreen (body)"
+   "format": "Sunscreen (body)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/capital-soleil/new/capital-soleil-website-pdp-protective-water-spf-50-hydrating-mosaic-1.jpg"
   },
   {
    "id": "homme-hydra-mag-c",
@@ -1425,7 +1456,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/hommes/cremes-pour-le-visage/peau-seche/vichy-homme-hydra-mag-c-plus-soin-hydratant-anti-fatigue-visage-plus-yeux",
    "checked": "2026-12-10",
-   "format": "Moisturiser (men)"
+   "format": "Moisturiser (men)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/men/vichy-220221-new-website-0247.jpg"
   },
   {
    "id": "dercos-ds-normal-oily",
@@ -1473,7 +1505,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-anti-pelliculaire-ds-cheveux-normaux-a-gras",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/hair-care/dercos-ds-normal-to-oily-hair/new-assets-mosaic/frame-10-1.png"
   },
   {
    "id": "dercos-ds-dry",
@@ -1520,7 +1553,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-anti-pelliculaire-ds-pour-cheveux-secs",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/dermatological-shampoo.png"
   },
   {
    "id": "dercos-anti-dandruff-sensitive",
@@ -1565,7 +1599,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-anti-pelliculaire-cuir-chevelu-sensible",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vic_061_vichy_dercos_anti-dandruff---sensitive-scalp-shampoo.png"
   },
   {
    "id": "dercos-psolution",
@@ -1609,7 +1644,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-psolution",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/psolution.png"
   },
   {
    "id": "dercos-aminexil-regen-booster",
@@ -1653,7 +1689,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/dercos-aminexil-clinical-r-e-g-e-n-booster",
    "checked": "2026-12-10",
-   "format": "Hair serum"
+   "format": "Hair serum",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/hair-care/dercos-aminexil-clinical-r-e-g-e-n-booster/mosaic-regen-fr/vichy-dercos-regen-website-pdp-mosaic-1.png"
   },
   {
    "id": "dercos-aminexil-clinical5-women",
@@ -1690,7 +1727,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-aminexil-clinical5-femme",
    "checked": "2026-12-10",
-   "format": "Hair treatment (vials)"
+   "format": "Hair treatment (vials)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vic-073_vichy-aminexil_women.jpg"
   },
   {
    "id": "dercos-aminexil-clinical5-men",
@@ -1726,7 +1764,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-aminexil-clinical5-homme",
    "checked": "2026-12-10",
-   "format": "Hair treatment (vials)"
+   "format": "Hair treatment (vials)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vic-074_vichy_aminexil-men.jpg"
   },
   {
    "id": "dercos-energy-plus-shampoo",
@@ -1772,7 +1811,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-shampooing-energisant",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/hair-care/dercos---energising-shampoo/updated-variant/200ml/energising-shampoo.png"
   },
   {
    "id": "dercos-densi-solutions-concentrate",
@@ -1814,7 +1854,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/dercos---densi-solutions---hair-mass-recreating-concentrate---thinning-and-sparse-hair",
    "checked": "2026-12-10",
-   "format": "Hair treatment (leave-in)"
+   "format": "Hair treatment (leave-in)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/other-products/dercos---densi-solutions---hair-mass-recreating-concentrate---thinning-and-sparse-hair/densi-solutions-thinning-sparse-hair-pack4.jpeg"
   },
   {
    "id": "dercos-densi-solutions-shampoo",
@@ -1861,7 +1902,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/chute-des-cheveux/dercos-densi-solutions-shampooing-densifiant",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vichy_dercos_densi_solutions_thickening_shampoo_250ml.jpg"
   },
   {
    "id": "dercos-neogenic-shampoo",
@@ -1893,7 +1935,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-shampooing-redensifiant-neogenic",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/other-products/all-products-new-variant-images/3337871324629_dercos_redensifying_shampoo.jpg"
   },
   {
    "id": "dercos-kera-solutions-shampoo",
@@ -1929,7 +1972,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-shampooing-reconstituant-kera-solutions",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vichy_dercos_kera_shampoo_250ml.png"
   },
   {
    "id": "dercos-kera-solutions-mask",
@@ -1972,7 +2016,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/masques-cheveux/dercos-kera-solutions-masque-reparateur-2min",
    "checked": "2026-12-10",
-   "format": "Hair mask"
+   "format": "Hair mask",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vichy_dercos_kera-solutions_masque_2min_reparateur.png"
   },
   {
    "id": "dercos-ultra-soothing-dry",
@@ -2005,7 +2050,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/dercos-shampooing-ultra-apaisant-cuirs-chevelus-sensibles-et-cheveux-secs",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vic_072_vichy_dercos_ultra-soothing---shampoo-for-reactive-scalp-and-dry-hair-200ml.png"
   },
   {
    "id": "dercos-mineral-soft-shampoo",
@@ -2042,7 +2088,8 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-mineral-doux-shampooing-doux-fortifiant",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/product-packshots---1/dercos/vic_065_vichy_dercos_mineral-soft---soft-and-fortifying-shampoo.jpg"
   },
   {
    "id": "dercos-sebo-corrector",
@@ -2081,7 +2128,8 @@
    "to_verify": [],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/shampooing-sebo-correcteur",
    "checked": "2026-12-10",
-   "format": "Shampoo"
+   "format": "Shampoo",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/hair-care/dercos-sebo-correcteur/dercos_main.png"
   },
   {
    "id": "dercos-collagen-17-filler",
@@ -2123,7 +2171,9 @@
    ],
    "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/collagen-17-treatment",
    "checked": "2026-12-10",
-   "format": "Hair treatment (pre-shampoo)"
+   "format": "Hair treatment (pre-shampoo)",
+   "image": "https://www.vichy.fr/-/media/project/loreal/brand-sites/vchy/emea/fr/products/hair-care/collagen-17-treatment/resized-image/ultra-repairing-treatment.png"
   }
- ]
+ ],
+ "image_credit": "Product images © Vichy Laboratoires / L'Oréal, shown from vichy.fr for team reference"
 }

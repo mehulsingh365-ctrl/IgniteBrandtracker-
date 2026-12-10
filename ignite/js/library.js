@@ -33,16 +33,21 @@
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'
   };
   function iconFor(p) {
-    const c = fold((p.format || p.category) + " " + (p.facts && p.facts.texture));
+    const c = fold(p.format || p.category);
     if (/sunscreen/.test(c)) return "sun";
     if (/vial/.test(c)) return "vial";
-    if (/spray|pre-shampoo|leave-in/.test(c)) return "spray";
+    if (/spray|pre-shampoo|leave-in|hair serum/.test(c)) return "spray";
     if (/shampoo|cleanser|micellar|make-up/.test(c)) return "bottle";
-    if (/serum|eye/.test(c) && !/cream/.test(c)) return "dropper";
-    if (/mask|spot|tube/.test(c)) return "tube";
+    if (/serum|eye/.test(c)) return "dropper";
+    if (/mask|spot/.test(c)) return "tube";
     return "jar";
   }
   const PALETTE = ["#2f5d8a", "#2e7d5b", "#a57a2a", "#7a4e9c", "#b54848", "#0f5c5c", "#8a5a3c", "#4a6b2f", "#5c4a8a", "#3c6e8a", "#8a3c6b", "#6b6b2f"];
+  // One colour per range so the grid can be scanned at a glance (generic colours, not brand assets)
+  const RANGE_TONES = { "Minéral 89": "#2f6fb0", "Liftactiv": "#1f3a5f", "Neovadiol": "#b5677d", "Normaderm": "#2e8a6a", "Aqualia Thermal": "#2b9bb0",
+    "Pureté Thermale": "#7fa7c9", "Capital Soleil": "#e08a2e", "Vichy Homme": "#4a4f57", "Dercos Anti-Dandruff": "#5a7d2f", "Dercos Psolution": "#7a6a3a",
+    "Dercos Aminexil": "#8a2f3a", "Dercos Densi-Solutions": "#6b4a8a", "Dercos Neogenic": "#3c4a8a", "Dercos Kera-Solutions": "#a0603a",
+    "Dercos Ultra-Soothing": "#4f8a8a", "Dercos Minéral Doux": "#5f8fb0", "Dercos Oil Control": "#3f7a4f", "Dercos Collagen 17": "#b0485f" };
   let RANGE_COLOR = {};
 
   const state = { q: "", brand: "All", range: "All", category: "All", concern: "All" };
@@ -73,6 +78,16 @@
       .concat(list.map(([v, n]) => `<button data-f="${key}" data-v="${esc(v)}" aria-pressed="${state[key] === v}">${esc(v)} <small>${n}</small></button>`)).join("");
   }
 
+  // Card visual: the product's own approved photo if one is set in products.json ("image"), otherwise a coloured tile with the pack shape
+  function visual(p, big) {
+    const col = RANGE_COLOR[p.range];
+    const label = `<span class="lib-vis__range">${esc(p.range.replace(/^Dercos /, ""))}</span><span class="lib-vis__brand">${esc(p.brand)}</span>`;
+    const tile = `<svg class="lib-vis__icon" viewBox="0 0 24 24" aria-hidden="true">${ICONS[iconFor(p)]}</svg>`;
+    if (p.image) return `<span class="lib-vis lib-vis--photo${big ? " lib-vis--big" : ""}" style="--c:${col}">${tile}
+      <img src="${esc(p.image)}" alt="${esc(p.name_en || p.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+        onerror="this.parentNode.classList.remove('lib-vis--photo');this.remove()">${label}</span>`;
+    return `<span class="lib-vis${big ? " lib-vis--big" : ""}" style="--c:${col}">${tile}${label}</span>`;
+  }
   function uniq(arr) { return [...new Set(arr)]; }
   function render() {
     const brands = uniq(PRODUCTS.map(p => p.brand));
@@ -88,14 +103,12 @@
     $("libClear").hidden = !filtered;
     $("libGrid").innerHTML = list.length ? list.map(p => `
       <button class="lib-card" data-id="${esc(p.id)}">
-        <span class="lib-card__icon" style="color:${RANGE_COLOR[p.range]};background:${RANGE_COLOR[p.range]}14">
-          <svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[iconFor(p)]}</svg>
-        </span>
-        <span class="lib-card__range">${esc(p.brand === "Dercos" ? p.range : p.brand + " · " + p.range)}</span>
+        ${visual(p)}
+        <span class="lib-card__body"><span class="lib-card__range">${esc(p.brand === "Dercos" ? p.range : p.brand + " · " + p.range)}</span>
         <span class="lib-card__name">${esc(p.name_en || p.name)}</span>
         <span class="lib-card__tags"><span>${esc(p.format || p.category)}</span>${(p.concerns || []).slice(0, 2).map(c => `<span>${esc(c)}</span>`).join("")}</span>
         <span class="lib-card__usp">${esc(p.usp)}</span>
-        ${(p.to_verify || []).length ? `<span class="lib-card__flag" title="Some details need checking">Some details to verify</span>` : ""}
+        ${(p.to_verify || []).length ? `<span class="lib-card__flag" title="Some details need checking">Some details to verify</span>` : ""}</span>
       </button>`).join("") : `<div class="empty">No product matches. Try another word or clear the filters.</div>`;
   }
 
@@ -109,8 +122,8 @@
     const openPoints = (p.to_verify || []).length ? `<div class="lib-verifybox"><strong>To verify</strong><ul>${p.to_verify.map(v => `<li>${esc(v)}</li>`).join("")}</ul></div>` : "";
     $("drawerEyebrow").textContent = `${p.brand} · ${p.range}`;
     $("drawerBody").innerHTML = `
+      ${visual(p, true)}
       <div class="lib-detail__top">
-        <span class="lib-card__icon lib-card__icon--lg" style="color:${RANGE_COLOR[p.range]};background:${RANGE_COLOR[p.range]}14"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[iconFor(p)]}</svg></span>
         <div><h3>${esc(p.name_en || p.name)}</h3><p class="muted small lib-detail__fr">${esc(p.name)}</p></div>
       </div>
       <div class="lib-card__tags lib-detail__tags"><span>${esc(p.format || p.category)}</span>${(p.concerns || []).map(c => `<span>${esc(c)}</span>`).join("")}</div>
@@ -123,7 +136,8 @@
       ${facts.length ? `<h4 class="lib-h">Other facts</h4><table class="lib-facts">${facts.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")}</table>` : ""}
       ${openPoints}
       <p class="lib-source"><a href="${esc(p.source)}" target="_blank" rel="noopener">Official product page ↗</a><span>Checked ${esc(fmtDate(p.checked))}</span></p>
-      <button class="link-more lib-copy" data-copy="${esc(p.id)}">Copy link to this product</button>`;
+      <button class="link-more lib-copy" data-copy="${esc(p.id)}">Copy link to this product</button>
+      ${p.image ? `<p class="lib-credit">Image © Vichy Laboratoires / L'Oréal, from vichy.fr.</p>` : ""}`;
     $("drawer").classList.add("is-open"); $("drawer").setAttribute("aria-hidden", "false");
     $("drawerBackdrop").hidden = false; $("drawerClose").focus();
     if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
@@ -149,7 +163,7 @@
     } catch (e) {
       $("libGrid").innerHTML = `<div class="empty">The product list couldn't be loaded. Please refresh the page.</div>`; return;
     }
-    uniq(PRODUCTS.map(p => p.range)).forEach((r, i) => { RANGE_COLOR[r] = PALETTE[i % PALETTE.length]; });
+    uniq(PRODUCTS.map(p => p.range)).forEach((r, i) => { RANGE_COLOR[r] = RANGE_TONES[r] || PALETTE[i % PALETTE.length]; });
     const nV = PRODUCTS.filter(p => p.brand === "Vichy").length, nD = PRODUCTS.filter(p => p.brand === "Dercos").length;
         $("libMeta").textContent = `${PRODUCTS.length} products (${nV} Vichy, ${nD} Dercos) · source: ${META.source_site || "vichy.fr"} · last checked ${fmtDate(META.checked)}`;
     render();

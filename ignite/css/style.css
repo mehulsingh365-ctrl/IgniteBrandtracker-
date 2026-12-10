@@ -834,3 +834,25 @@ body:not(.has-ask) .ask-pill { background: var(--soft); color: var(--ink); }
 .lib-note { padding-top: 32px; padding-bottom: 48px; max-width: 900px; }
 @media (max-width: 700px) { .lib__filter { grid-template-columns: 1fr; gap: 6px; } .lib__filter .filterbar__label { padding-top: 0; } .lib-card__name { font-size: 20px; } }
 .lib__filter .filterbar__label { display: block; }
+
+/* Product Library: visual tiles (official photo on a soft range-colour background; coloured tile if the photo can't load) */
+.lib-card { padding: 0; overflow: hidden; gap: 0; }
+.lib-card__body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; flex: 1; }
+.lib-vis { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; color: #fff; overflow: hidden;
+  background: radial-gradient(120% 90% at 30% 20%, color-mix(in srgb, var(--c) 55%, #fff) 0%, var(--c) 60%, color-mix(in srgb, var(--c) 80%, #000) 100%); }
+.lib-vis__icon { width: 42%; height: 42%; fill: rgba(255,255,255,.12); stroke: #fff; stroke-width: 1.1; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 8px 14px rgba(0,0,0,.18)); transition: transform .3s; }
+.lib-card:hover .lib-vis__icon { transform: translateY(-3px) scale(1.03); }
+.lib-vis__range { position: absolute; left: 14px; bottom: 12px; font-size: 10.5px; letter-spacing: var(--track); text-transform: uppercase; font-weight: 500; z-index: 2; }
+.lib-vis__brand { position: absolute; right: 14px; top: 12px; font-size: 10px; letter-spacing: var(--track); text-transform: uppercase; opacity: .85; z-index: 2; }
+/* photo version */
+.lib-vis--photo { color: var(--c); background: radial-gradient(90% 80% at 50% 45%, #fff 0%, color-mix(in srgb, var(--c) 10%, #fff) 55%, color-mix(in srgb, var(--c) 22%, #fff) 100%); }
+.lib-vis--photo .lib-vis__icon { display: none; }
+.lib-vis--photo img { position: absolute; inset: 6% 10% 12%; width: 80%; height: 82%; object-fit: contain; mix-blend-mode: multiply; transform: scale(1.12); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.lib-card:hover .lib-vis--photo img { transform: scale(1.18); }
+.lib-vis--photo .lib-vis__range { background: #fff; color: var(--c); padding: 4px 10px; border-radius: 999px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.lib-vis--photo .lib-vis__brand { color: var(--ink-2); }
+.lib-vis--photo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--c); }
+.lib-vis--big { aspect-ratio: 16 / 10; border-radius: var(--r); margin-bottom: 18px; }
+.lib-vis--big .lib-vis__icon { width: 30%; height: 50%; }
+.lib-vis--big.lib-vis--photo img { inset: 6% 15% 12%; width: 70%; height: 82%; }
+.lib-credit { margin-top: 10px !important; font-size: 11.5px !important; color: var(--muted); }
