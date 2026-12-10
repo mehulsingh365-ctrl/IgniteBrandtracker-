@@ -1,0 +1,2129 @@
+{
+ "_note": "Ignite Product Library. One entry per product. Edit or add entries here; the page updates itself. Fields: brand, range, name (official French name), name_en (plain English), category, concerns, ingredients [{name, what_it_does}], usp, claims, who_for, facts {texture, sizes, refill, tested, how_to_use, other}, to_verify (fields not confirmed on the official page), source (official page), checked (date read).",
+ "source_site": "vichy.fr (France)",
+ "checked": "2026-12-10",
+ "products": [
+  {
+   "id": "mineral-89-booster-serum",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Sérum Booster quotidien fortifiant et repulpant",
+   "name_en": "Minéral 89 Hydrating & Plumping Daily Booster (serum)",
+   "category": "Serum",
+   "concerns": [
+    "Dehydration",
+    "Sensitive skin",
+    "Skin barrier"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water (89%)",
+     "what_it_does": "Rich in 15 minerals; helps strengthen the skin barrier against daily aggressors."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Draws and holds water at the skin's surface to plump and smooth."
+    },
+    {
+     "name": "Polyglutamic acid",
+     "what_it_does": "Biotech-derived; works up to 10 layers deep in the upper skin to seal in hydration."
+    }
+   ],
+   "usp": "The range's first step: 89% Vichy Volcanic Water plus 'twin hydrating acids' (hyaluronic + polyglutamic) for surface and multi-layer hydration.",
+   "claims": [
+    "Up to 700h of hydration (cumulative, for one 50 ml bottle)",
+    "87% find their skin healthier",
+    "83% find their skin softer",
+    "85% find their skin smoother (after 28 days)",
+    "Daily dose of strength and hydration"
+   ],
+   "who_for": "All skin types, including sensitive skin; for women and men.",
+   "facts": {
+    "texture": "Very light fluid gel; no greasy film or sticky feel. Use alone or under day/night cream.",
+    "sizes": "50 ml",
+    "refill": "Yes, a refill is sold on vichy.fr",
+    "tested": "Hypoallergenic; tested on sensitive skin; fragrance-free, alcohol-free, paraben-free",
+    "how_to_use": "3 pumps on clean, dry face, morning and/or evening."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/serum-booster-mineral89",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "mineral-89-72h-cream",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Crème Boost d'Hydratation 72H",
+   "name_en": "Minéral 89 72H Moisture Boosting Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Dehydration",
+    "Dry skin",
+    "Skin barrier"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "Strengthens the skin's protective barrier and its antioxidant defences."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Holds up to 1,000 times its weight in water to hydrate and plump."
+    },
+    {
+     "name": "Vitamin B3 (niacinamide)",
+     "what_it_does": "Antioxidant that works on the skin barrier and helps even skin tone."
+    },
+    {
+     "name": "Vitamin E",
+     "what_it_does": "Antioxidant that helps protect cells from oxidation."
+    },
+    {
+     "name": "Squalane",
+     "what_it_does": "Helps make skin softer and bouncier."
+    }
+   ],
+   "usp": "A barrier-strengthening moisturiser that keeps skin hydrated for up to 72 hours.",
+   "claims": [
+    "Hydration for up to 72 hours",
+    "Barrier recovers faster after 3 applications",
+    "+78% overall skin hydration (after 3 applications, vs untreated skin)",
+    "Reduces tightness and discomfort of dry skin"
+   ],
+   "who_for": "Dry and dehydrated skin that feels tight or uncomfortable.",
+   "facts": {
+    "texture": "Melting, refreshing cream; absorbs fast, non-greasy finish. Use as a day cream before sun protection.",
+    "sizes": "50 ml (a tube version is also sold)",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/creme-boost-d-hydratation-72h-mineral-89",
+   "checked": "2026-12-10",
+   "format": "Moisturiser"
+  },
+  {
+   "id": "mineral-89-matte-sorbet",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Sorbet Mat Hydratation 48H",
+   "name_en": "Minéral 89 48H Moisture Matte Sorbet",
+   "category": "Moisturiser",
+   "concerns": [
+    "Dehydration",
+    "Oily skin & shine"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals and trace elements that revitalise, soothe and strengthen skin."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Improves barrier function, evens tone, calms redness and regulates sebum."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates intensely and plumps."
+    },
+    {
+     "name": "Squalane",
+     "what_it_does": "Light lipid that hydrates and nourishes."
+    },
+    {
+     "name": "Liquorice extract",
+     "what_it_does": "Soothing; helps reduce redness."
+    },
+    {
+     "name": "Glycerin",
+     "what_it_does": "Soothes skin against external aggressors."
+    }
+   ],
+   "usp": "An ultra-light, cooling gel cream that hydrates for 48h and mattifies instantly.",
+   "claims": [
+    "48h long-lasting hydration",
+    "Mattifies skin instantly (measured after 15 min)",
+    "Helps lower skin temperature for an immediate cooling effect",
+    "Strengthens the skin barrier"
+   ],
+   "who_for": "Normal, combination to oily skin.",
+   "facts": {
+    "texture": "Ultra-light, refreshing gel",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Non-comedogenic; fragrance-free; dermatologically tested"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/mineral-89---48h-moisture-matte-sorbet-tube-cream",
+   "checked": "2026-12-10",
+   "format": "Moisturiser"
+  },
+  {
+   "id": "mineral-89-eye-gel",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Gel Contour des Yeux",
+   "name_en": "Minéral 89 Eye Gel",
+   "category": "Eye care",
+   "concerns": [
+    "Dehydration",
+    "Wrinkles & firmness",
+    "Dullness & tired skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water (89%)",
+     "what_it_does": "Mineral-rich base of the formula."
+    },
+    {
+     "name": "Pure hyaluronic acid",
+     "what_it_does": "Hydrates the delicate eye area."
+    },
+    {
+     "name": "Caffeine",
+     "what_it_does": "Part of the trio that gives a brighter, more rested look."
+    }
+   ],
+   "usp": "Hydrates, brightens and smooths fine lines on the delicate eye area.",
+   "claims": [
+    "Hydrates, brightens and smooths fine lines of the eye contour",
+    "Brighter, more rested look; wrinkles less visible"
+   ],
+   "who_for": "Anyone wanting a light hydrating eye care.",
+   "facts": {
+    "texture": "Comforting cream-gel",
+    "sizes": "15 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; fragrance-free; dermatologically tested"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-et-cremes-yeux/signes-de-lage/mineral89-gel-yeux",
+   "checked": "2026-12-10",
+   "format": "Eye care"
+  },
+  {
+   "id": "mineral-89-spf50-fluid",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Fluide Quotidien Boost d'Hydratation 72H SPF 50+",
+   "name_en": "Minéral 89 72H Moisture Boosting Fluid SPF50+",
+   "category": "Moisturiser",
+   "concerns": [
+    "Dehydration",
+    "Sun protection"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "Strengthens the skin barrier and antioxidant defences."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Holds up to 1,000 times its weight in water to hydrate and plump."
+    },
+    {
+     "name": "Vitamin B3 (niacinamide)",
+     "what_it_does": "Antioxidant that works on the barrier and evens tone."
+    },
+    {
+     "name": "Vitamin E",
+     "what_it_does": "Antioxidant that helps protect cells from oxidation."
+    }
+   ],
+   "usp": "The Minéral 89 daily moisturiser with SPF50+, so hydration and UV protection come in one step.",
+   "claims": [
+    "Up to 72h hydration",
+    "100% of users say it leaves no white marks",
+    "Fortified, plumped and protected skin"
+   ],
+   "who_for": "People who want a daily moisturiser with high sun protection.",
+   "facts": {
+    "texture": "Light fluid with a radiant, luminous finish",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; fragrance-free; dermatologically tested; non-comedogenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/fluide-quotidien-boost-d-39-hydratation-72h-spf-50-mineral-89",
+   "checked": "2026-12-10",
+   "format": "Moisturiser with SPF"
+  },
+  {
+   "id": "mineral-89-night-cream",
+   "brand": "Vichy",
+   "range": "Minéral 89",
+   "name": "Minéral 89 Crème Hydratante Récupération Nuit",
+   "name_en": "Minéral 89 Moisture Recovery Night Cream",
+   "category": "Night cream",
+   "concerns": [
+    "Dehydration",
+    "Dullness & tired skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Melatonin",
+     "what_it_does": "Helps activate skin recovery overnight and boosts antioxidant defences."
+    },
+    {
+     "name": "Pure hyaluronic acid",
+     "what_it_does": "Holds up to 1,000 times its weight in water to hydrate and plump."
+    }
+   ],
+   "usp": "A melatonin night cream: skin recovers 30% faster and looks rested, as after a full night's sleep.",
+   "claims": [
+    "Accelerates skin recovery by 30% (instrumental test, 1h)",
+    "Boosts skin hydration",
+    "Skin looks rested on waking"
+   ],
+   "who_for": "Skin stressed by daily aggressors or lack of sleep.",
+   "facts": {
+    "texture": "Cream; does not stain pillows",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/peau-seche/mineral-89-moisture-recovery-night-cream",
+   "checked": "2026-12-10",
+   "format": "Night cream"
+  },
+  {
+   "id": "liftactiv-cs16-serum",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Collagen Specialist 16 Bonding Sérum",
+   "name_en": "Liftactiv Collagen Specialist 16 Bonding Serum",
+   "category": "Serum",
+   "concerns": [
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Rhamnose",
+     "what_it_does": "Plant-derived sugar that stimulates collagen and protects the skin's support matrix."
+    },
+    {
+     "name": "Peptides",
+     "what_it_does": "Cell messengers that stimulate collagen, improve firmness and calm inflammation."
+    },
+    {
+     "name": "Maitake extract",
+     "what_it_does": "Mushroom extract that protects cells from oxidative stress and supports collagen."
+    },
+    {
+     "name": "HEPES",
+     "what_it_does": "Gentle exfoliating acid that removes dead cells and helps fade dark spots."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Improves skin texture, strengthens the barrier and reduces signs of ageing."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates intensely and plumps."
+    }
+   ],
+   "usp": "'Boosts and bonds' collagen to correct 16 signs of ageing, from wrinkles and firmness to radiance and pores.",
+   "claims": [
+    "+350% collagen boost (in vitro, ingredients at serum level)",
+    "84% of users find their wrinkles reduced (12 weeks)",
+    "Compensates 2 years of collagen loss (instrumental test, 3 months)",
+    "Corrects 16 signs of ageing"
+   ],
+   "who_for": "All skin types showing signs of ageing.",
+   "facts": {
+    "texture": "Clear, translucent, fast-absorbing, non-sticky",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-collagen-specialist-16-bonding-serum",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "liftactiv-cs16-day-cream",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Collagen Specialist 16 Crème de jour",
+   "name_en": "Liftactiv Collagen Specialist 16 Day Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Rhamnose",
+     "what_it_does": "Plant-derived sugar that stimulates collagen and protects the skin's support matrix."
+    },
+    {
+     "name": "Peptides",
+     "what_it_does": "Stimulate collagen and improve firmness."
+    },
+    {
+     "name": "Maitake extract",
+     "what_it_does": "Protects cells from oxidative stress and supports collagen."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Improves texture, strengthens the barrier, reduces signs of ageing."
+    },
+    {
+     "name": "Vitamin CG",
+     "what_it_does": "Protects from free radicals, fades pigment spots and boosts radiance."
+    }
+   ],
+   "usp": "The Collagen Specialist 16 day cream: boosts and bonds collagen in a velvety texture with a powdery finish.",
+   "claims": [
+    "+200% collagen boost (in vitro, ingredients)",
+    "83% say skin is firmer (self-assessment, 6 weeks)",
+    "Corrects 16 signs of ageing",
+    "Helps redefine facial contours"
+   ],
+   "who_for": "Skin showing loss of firmness, wrinkles and sagging.",
+   "facts": {
+    "texture": "Light, fast-absorbing, non-sticky, fragrance-free; velvet texture with powdery finish",
+    "sizes": "50 ml",
+    "refill": "A refill exists for the SPF 50 day-cream version",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/signes-de-l-age/liftactiv-collagen-specialist-16-day-cream",
+   "checked": "2026-12-10",
+   "format": "Day cream"
+  },
+  {
+   "id": "liftactiv-vitamin-c-serum",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Sérum antioxydant à 16% de Vitamine C Pure",
+   "name_en": "Liftactiv 16% Pure Vitamin C Brightening Serum",
+   "category": "Serum",
+   "concerns": [
+    "Dullness & tired skin",
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Vitamin C (16% pure)",
+     "what_it_does": "Protects skin from free radicals."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates, plumps and smooths dehydration lines."
+    },
+    {
+     "name": "Anti-glycation actives",
+     "what_it_does": "Help protect skin from external aggressors (incl. sugar-related ageing)."
+    }
+   ],
+   "usp": "16% pure vitamin C to fight 'lifestyle ageing' (UV, pollution, lack of sleep, excess sugar) and revive radiance in 10 days.",
+   "claims": [
+    "Revives radiance and smooths fine lines in just 10 days",
+    "83% say skin is more radiant",
+    "73% say complexion looks fresher",
+    "71% say skin looks smoother"
+   ],
+   "who_for": "Dull, tired skin showing first lines.",
+   "facts": {
+    "texture": "Fluid, sensorial, absorbs quickly without stickiness",
+    "sizes": "20 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-vitaminc-serum-20ml",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "liftactiv-b3-serum",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Sérum B3 Anti-Taches Brunes et Anti-Rides",
+   "name_en": "Liftactiv B3 Dark Spots Serum",
+   "category": "Serum",
+   "concerns": [
+    "Dark spots",
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Niacinamide (vitamin B3)",
+     "what_it_does": "Works on texture, pores, the barrier and signs of ageing, including pigment spots."
+    },
+    {
+     "name": "Glycolic acid",
+     "what_it_does": "Fruit acid that exfoliates to smooth texture, reduce dark spots and boost radiance."
+    },
+    {
+     "name": "Melasyl",
+     "what_it_does": "Visibly reduces persistent dark spots by intercepting excess melanin before it marks the skin."
+    }
+   ],
+   "usp": "A dark-spot serum combining niacinamide, glycolic acid and L'Oréal's Melasyl molecule.",
+   "claims": [
+    "Corrects dark spots and evens skin tone",
+    "Up to -86% dark-spot intensity (on a third of the panel after 3 months; average across 39 subjects: 38.5%)"
+   ],
+   "who_for": "Skin with dark spots and uneven tone.",
+   "facts": {
+    "texture": "",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Fragrance-free"
+   },
+   "to_verify": [
+    "texture",
+    "headline figure (-86%): the page's figure appears without its % sign"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-serum-b3-anti-taches",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "liftactiv-b3-retinol-night",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Crème de Nuit B3 Anti-Taches au Rétinol Pur",
+   "name_en": "Liftactiv B3 Dark Spots Night Cream with Pure Retinol",
+   "category": "Night cream",
+   "concerns": [
+    "Dark spots",
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Niacinamide (vitamin B3)",
+     "what_it_does": "Works on texture, pores, the barrier and pigment spots."
+    },
+    {
+     "name": "Pure retinol",
+     "what_it_does": "Promotes intensive cell renewal."
+    }
+   ],
+   "usp": "Night-time retinol plus niacinamide to speed up cell renewal and fade dark spots.",
+   "claims": [
+    "Accelerates cell renewal",
+    "Reduces dark spots and evens skin tone"
+   ],
+   "who_for": "Skin with dark spots wanting a night renewal treatment.",
+   "facts": {
+    "texture": "Smooth, non-sticky, non-greasy; absorbs quickly",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [
+    "clinical results (none readable on the page)"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-de-nuit/signes-de-lage/liftactiv-creme-b3-anti-taches-nuit-au-retinol-pur",
+   "checked": "2026-12-10",
+   "format": "Night cream"
+  },
+  {
+   "id": "liftactiv-ha-filler-serum",
+   "brand": "Vichy",
+   "range": "Liftactiv",
+   "name": "Liftactiv Sérum H.A. Epidermic Filler",
+   "name_en": "Liftactiv H.A. Epidermic Filler Serum",
+   "category": "Serum",
+   "concerns": [
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates intensely and plumps."
+    },
+    {
+     "name": "Vitamin C",
+     "what_it_does": "Protects skin from free radicals."
+    },
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals that revitalise, soothe and strengthen skin."
+    }
+   ],
+   "usp": "A plumping hyaluronic-acid serum for face and eye area, inspired by 'filler' results, without needles.",
+   "claims": [
+    "Plumps the face and eye contour instantly",
+    "-47% wrinkles and -60% fine lines after 6 weeks (clinical score, 53 women)",
+    "-14% wrinkles and -19% fine lines after 2 weeks"
+   ],
+   "who_for": "Skin with wrinkles and loss of firmness; usable around the eyes.",
+   "facts": {
+    "texture": "Watery, light, absorbs instantly",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Fragrance-free",
+    "how_to_use": "Apply first on crow's feet and nasolabial folds, then the rest of the face, morning and evening."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/signes-de-lage/liftactiv-ha-epidermic-filler-serum",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "neovadiol-longevity-cream",
+   "brand": "Vichy",
+   "range": "Neovadiol",
+   "name": "Neovadiol Crème Revolumisante Longevity",
+   "name_en": "Neovadiol Longevity Revolumizing Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Wrinkles & firmness",
+    "Mature & menopause skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Longevisia technology",
+     "what_it_does": "13% of the formula: Pro-Xylane + niacinamide + Senevisium®. Helps cells' ability to recreate skin tissue (+31% epidermal thickness on a reconstructed-skin model)."
+    },
+    {
+     "name": "Pro-Xylane",
+     "what_it_does": "Skin looks bouncier and firmer; wrinkles less visible."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Gives a radiant, even complexion."
+    }
+   ],
+   "usp": "Vichy's 'skin longevity' hero: replumps volume in 5 key areas of the face, backed by 20+ years of longevity research.",
+   "claims": [
+    "Replumps skin volume in 5 key areas of the face",
+    "Skin immediately firmer and nourished",
+    "+31% epidermal thickness in 6 weeks (reconstructed-skin model)",
+    "Built on 20+ years of longevity research and 30+ years of mature-skin expertise"
+   ],
+   "who_for": "Mature skin (50+) losing volume; after 50, cells lose the ability to regenerate tissue, per Vichy.",
+   "facts": {
+    "texture": "Rich, enveloping texture designed to mimic skin's own structure",
+    "sizes": "50 ml",
+    "refill": "Yes, a refill is sold on vichy.fr",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-longevity-revolumizing-cream",
+   "checked": "2026-12-10",
+   "format": "Day cream"
+  },
+  {
+   "id": "neovadiol-meno5-bi-serum",
+   "brand": "Vichy",
+   "range": "Neovadiol",
+   "name": "Neovadiol Bi-Sérum Meno 5",
+   "name_en": "Neovadiol Meno 5 Bi-Serum",
+   "category": "Serum",
+   "concerns": [
+    "Mature & menopause skin",
+    "Dark spots",
+    "Wrinkles & firmness",
+    "Dullness & tired skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Omegas 3-6-9",
+     "what_it_does": "Make up for lost skin lipids to nourish deeply."
+    },
+    {
+     "name": "Glycolic acid",
+     "what_it_does": "Exfoliates to smooth texture, reduce dark spots and boost radiance."
+    },
+    {
+     "name": "Pro-Xylane",
+     "what_it_does": "Plumps and firms; wrinkles and sagging less visible."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Works on texture, pores, barrier and signs of ageing."
+    },
+    {
+     "name": "Vitamin CG",
+     "what_it_does": "Protects from free radicals, fades spots, adds radiance."
+    }
+   ],
+   "usp": "A two-phase serum for peri- and post-menopause that targets 5 menopause skin signs: age spots, sagging, density, wrinkles and dullness.",
+   "claims": [
+    "Reactivates skin mechanisms at menopause",
+    "-13 sagging (clinical, 42 women, 2 months)",
+    "-22 age spots (instrumental, spot size, 41 women, 2 months)"
+   ],
+   "who_for": "Women in peri- and post-menopause.",
+   "facts": {
+    "texture": "Bi-phase serum: shake before use",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Dermatologically tested",
+    "how_to_use": "Twice a day before cream; avoid eye contour and lips."
+   },
+   "to_verify": [
+    "units of the -13 / -22 results (shown without a % sign)"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/menopause/neovadiol-meno5-bi-serum-peri-et-post-menopause",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "neovadiol-peri-day-cream",
+   "brand": "Vichy",
+   "range": "Neovadiol",
+   "name": "Neovadiol Péri-Ménopause Crème de Jour Redensifiante Liftante",
+   "name_en": "Neovadiol Peri-Menopause Redensifying Lifting Day Cream (normal to combination skin)",
+   "category": "Moisturiser",
+   "concerns": [
+    "Mature & menopause skin",
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Pro-Xylane",
+     "what_it_does": "Plumps and firms; wrinkles and sagging less visible."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Works on texture, pores, barrier and signs of ageing."
+    },
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates intensely and plumps."
+    }
+   ],
+   "usp": "A redensifying, lifting day cream designed for skin changes during peri-menopause.",
+   "claims": [
+    "Redensifying, anti-wrinkle, radiance booster",
+    "40% hydration (instrumental, 24 women, after 4h)",
+    "22% elasticity (instrumental, 40 women)"
+   ],
+   "who_for": "Women in peri-menopause with normal to combination skin.",
+   "facts": {
+    "texture": "",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Dermatologically tested",
+    "how_to_use": "Morning on face, neck and décolleté."
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-peri-menopause-creme-jour-redensifiante-liftante-peaux-normales-a-mixtes-50ml",
+   "checked": "2026-12-10",
+   "format": "Day cream"
+  },
+  {
+   "id": "neovadiol-post-day-cream",
+   "brand": "Vichy",
+   "range": "Neovadiol",
+   "name": "Neovadiol Post-Ménopause Crème de Jour Relipidante Anti-Relâchement",
+   "name_en": "Neovadiol Post-Menopause Replenishing Anti-Sagginess Day Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Mature & menopause skin",
+    "Wrinkles & firmness",
+    "Dry skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Pro-Xylane",
+     "what_it_does": "Plumps and firms; wrinkles and sagging less visible."
+    },
+    {
+     "name": "Omegas 3-6-9",
+     "what_it_does": "Make up for lost skin lipids to nourish deeply."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Purifies, soothes and reduces the look of redness."
+    }
+   ],
+   "usp": "Replenishes lipids lost after menopause to fight dryness, wrinkles and sagging.",
+   "claims": [
+    "Replenishing, fights dryness, anti-wrinkle, anti-sagging",
+    "-25% sagging and -28% wrinkles (clinical, 219 women, 3 months)"
+   ],
+   "who_for": "Women after menopause with dry, sagging skin.",
+   "facts": {
+    "texture": "",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Dermatologically tested",
+    "how_to_use": "Morning on face, neck and décolleté."
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-post-menopause-creme-jour-relipidante-anti-relachement",
+   "checked": "2026-12-10",
+   "format": "Day cream"
+  },
+  {
+   "id": "neovadiol-rose-platinium",
+   "brand": "Vichy",
+   "range": "Neovadiol",
+   "name": "Neovadiol Rose Platinium Crème Éclat Fortifiante",
+   "name_en": "Neovadiol Rose Platinium Fortifying Radiance Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Mature & menopause skin",
+    "Dullness & tired skin"
+   ],
+   "ingredients": [],
+   "usp": "For skin over 60 that has thinned and lost radiance: instantly reactivates a natural rosy glow for stronger skin.",
+   "claims": [
+    "Fortifies and tones the skin",
+    "93% say skin is more comfortable",
+    "83% say skin is suppler",
+    "74% say complexion is less yellow (self-assessment, 54 women aged 65–74)"
+   ],
+   "who_for": "Skin over 60 (tested on women aged 65–74).",
+   "facts": {
+    "texture": "",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested"
+   },
+   "to_verify": [
+    "ingredients",
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/menopause/neovadiol-rose-platinium",
+   "checked": "2026-12-10",
+   "format": "Day cream"
+  },
+  {
+   "id": "normaderm-cleansing-gel",
+   "brand": "Vichy",
+   "range": "Normaderm",
+   "name": "Normaderm Gel Nettoyant Purifiant Intense",
+   "name_en": "Normaderm Purifying Cleansing Gel",
+   "category": "Cleanser",
+   "concerns": [
+    "Acne & blemishes",
+    "Oily skin & shine"
+   ],
+   "ingredients": [
+    {
+     "name": "Probiotic fractions",
+     "what_it_does": "Regenerate and soothe the skin."
+    },
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals that revitalise, soothe and strengthen skin."
+    }
+   ],
+   "usp": "A foaming gel with 'peeling-effect' ingredients plus a soothing agent: removes sebum and impurities without drying.",
+   "claims": [
+    "Removes impurities and excess sebum",
+    "Does not dry out the skin",
+    "Clinically proven on acne-prone skin"
+   ],
+   "who_for": "Oily, acne-prone skin.",
+   "facts": {
+    "texture": "Foaming gel",
+    "sizes": "",
+    "refill": "",
+    "tested": "Hypoallergenic; non-comedogenic"
+   },
+   "to_verify": [
+    "sizes"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-gel-nettoyant-purifiant-en-profondeur",
+   "checked": "2026-12-10",
+   "format": "Cleanser"
+  },
+  {
+   "id": "normaderm-probio-bha-serum",
+   "brand": "Vichy",
+   "range": "Normaderm",
+   "name": "Normaderm Sérum Anti-Imperfections Probio-BHA",
+   "name_en": "Normaderm Probio-BHA Anti-Blemish Serum",
+   "category": "Serum",
+   "concerns": [
+    "Acne & blemishes"
+   ],
+   "ingredients": [
+    {
+     "name": "Salicylic acid (BHA)",
+     "what_it_does": "Exfoliates, purifies, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Glycolic acid",
+     "what_it_does": "Exfoliates to smooth texture and boost radiance."
+    },
+    {
+     "name": "Probiotic fractions",
+     "what_it_does": "Regenerate and soothe the skin."
+    }
+   ],
+   "usp": "A serum targeting adult hormonal acne, pairing exfoliating acids with soothing probiotic fractions.",
+   "claims": [
+    "Corrects blemishes linked to hormonal acne",
+    "-52% breakouts, -57% sebum, -27% blackheads, -66% red marks (clinical study, 42 days)"
+   ],
+   "who_for": "Adults with hormonal acne and blemishes.",
+   "facts": {
+    "texture": "",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; non-comedogenic",
+    "how_to_use": "5 drops once a day after cleansing; avoid eye contour."
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/acne/normaderm-serum-probio-bha-anti-imperfections",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "normaderm-sos-sulfur-paste",
+   "brand": "Vichy",
+   "range": "Normaderm",
+   "name": "Normaderm Pâte Anti-Boutons S.O.S au Soufre",
+   "name_en": "Normaderm S.O.S Anti-Blemish Sulfur Paste",
+   "category": "Spot treatment",
+   "concerns": [
+    "Acne & blemishes"
+   ],
+   "ingredients": [
+    {
+     "name": "Sulfur (10%)",
+     "what_it_does": "Antibacterial and drying action on spots."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Soothes, purifies and reduces the look of redness."
+    },
+    {
+     "name": "Glycolic acid",
+     "what_it_does": "Purifies and exfoliates."
+    }
+   ],
+   "usp": "A targeted 10% sulfur paste that dries out, calms and shrinks the look of individual spots.",
+   "claims": [
+    "Dries, soothes and reduces the appearance of spots",
+    "Clinically proven effect on spot diameter, size and redness"
+   ],
+   "who_for": "Oily, acne-prone skin with occasional spots.",
+   "facts": {
+    "texture": "Cream",
+    "sizes": "20 ml",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/normaderm-s-o-s-pate-anti-boutons-au-soufre",
+   "checked": "2026-12-10",
+   "format": "Spot treatment"
+  },
+  {
+   "id": "normaderm-double-correction",
+   "brand": "Vichy",
+   "range": "Normaderm",
+   "name": "Normaderm Soin Quotidien Double Correction",
+   "name_en": "Normaderm Phytosolution Double-Correction Daily Care",
+   "category": "Moisturiser",
+   "concerns": [
+    "Acne & blemishes"
+   ],
+   "ingredients": [
+    {
+     "name": "Probiotic fractions",
+     "what_it_does": "Regenerate and soothe the skin."
+    }
+   ],
+   "usp": "A daily moisturiser that corrects blemishes and helps skin regenerate.",
+   "claims": [
+    "Corrects blemishes and regenerates skin",
+    "-62% acne marks; 41% breakouts (clinical, 50 women aged 18–45, 8 weeks)"
+   ],
+   "who_for": "Acne-prone and sensitive skin (study panel: half each).",
+   "facts": {
+    "texture": "",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "",
+    "how_to_use": "Morning or evening on clean, dry skin; avoid eye contour; use sun protection by day."
+   },
+   "to_verify": [
+    "texture",
+    "tested",
+    "exact wording of the '41% breakouts' result"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/acne/soin-double-correction-normaderm-phytosolution",
+   "checked": "2026-12-10",
+   "format": "Moisturiser"
+  },
+  {
+   "id": "normaderm-3-in-1",
+   "brand": "Vichy",
+   "range": "Normaderm",
+   "name": "Normaderm Gommage + Nettoyant + Masque 3 en 1",
+   "name_en": "Normaderm 3-in-1 Scrub + Cleanser + Mask",
+   "category": "Cleanser",
+   "concerns": [
+    "Acne & blemishes",
+    "Oily skin & shine"
+   ],
+   "ingredients": [
+    {
+     "name": "Clay (25%)",
+     "what_it_does": "Mask action that mattifies and clarifies."
+    },
+    {
+     "name": "'Peeling-effect' ingredients (incl. glycolic acid)",
+     "what_it_does": "Exfoliate to help unclog pores."
+    },
+    {
+     "name": "Soothing agent",
+     "what_it_does": "Calms the skin."
+    }
+   ],
+   "usp": "One creamy product with three uses: scrub to unclog pores, cleanser to cut sebum, mask to mattify.",
+   "claims": [
+    "Unclogs pores, reduces sebum, mattifies",
+    "3 uses: exfoliator, cleansing cream, mask"
+   ],
+   "who_for": "Oily skin with clogged pores.",
+   "facts": {
+    "texture": "Creamy",
+    "sizes": "125 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/nettoyants-et-toniques-visage/acne/normaderm-3-en-1-nettoyant-exfoliant-masque",
+   "checked": "2026-12-10",
+   "format": "Cleanser / scrub / mask"
+  },
+  {
+   "id": "aqualia-serum",
+   "brand": "Vichy",
+   "range": "Aqualia Thermal",
+   "name": "Aqualia Thermal Sérum Réhydratant",
+   "name_en": "Aqualia Thermal Rehydrating Serum",
+   "category": "Serum",
+   "concerns": [
+    "Dehydration",
+    "Dry skin",
+    "Wrinkles & firmness"
+   ],
+   "ingredients": [
+    {
+     "name": "Pure hyaluronic acid",
+     "what_it_does": "Hydrates and helps keep skin hydrated."
+    },
+    {
+     "name": "Plant sugar (mannose)",
+     "what_it_does": "Helps hydrate and maintain hydration."
+    },
+    {
+     "name": "Vichy Volcanic Water (15 minerals)",
+     "what_it_does": "Helps hydrate and maintain hydration."
+    }
+   ],
+   "usp": "48 hours of 'dynamic hydration' to revitalise dry, dehydrated skin and smooth lines.",
+   "claims": [
+    "48h of dynamic hydration",
+    "Revitalises dry and dehydrated skin",
+    "Smooths wrinkles and fine lines"
+   ],
+   "who_for": "Dry and dehydrated skin.",
+   "facts": {
+    "texture": "",
+    "sizes": "30 ml",
+    "refill": "",
+    "tested": "Dermatologically tested; paraben-free; non-comedogenic",
+    "other": "Contains fragrance (listed in the ingredients)"
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/serums-pour-le-visage/peau-seche/aqualia-thermal-serum-rehydratant",
+   "checked": "2026-12-10",
+   "format": "Serum"
+  },
+  {
+   "id": "aqualia-rich-cream",
+   "brand": "Vichy",
+   "range": "Aqualia Thermal",
+   "name": "Aqualia Thermal Crème Réhydratante Riche",
+   "name_en": "Aqualia Thermal Rich Rehydrating Cream",
+   "category": "Moisturiser",
+   "concerns": [
+    "Dehydration",
+    "Dry skin"
+   ],
+   "ingredients": [
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Intense hydration."
+    },
+    {
+     "name": "Vichy mineralising water",
+     "what_it_does": "Fortifying; helps reinforce skin barriers."
+    },
+    {
+     "name": "Mannose (plant sugar)",
+     "what_it_does": "Helps hydrate."
+    }
+   ],
+   "usp": "A rich cream with 97% natural-origin ingredients that refreshes instantly and keeps skin hydrated up to 48h.",
+   "claims": [
+    "Instant refreshment, plumped skin, long-lasting hydration",
+    "Hydrated up to 48 hours",
+    "Barriers strengthened against climate changes, stress and pollution",
+    "97% natural-origin ingredients"
+   ],
+   "who_for": "Dry and dehydrated skin.",
+   "facts": {
+    "texture": "Rich cream",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/cremes-et-hydratants-visage/peau-seche/aqualia-thermal-creme-rehydratante-riche",
+   "checked": "2026-12-10",
+   "format": "Moisturiser"
+  },
+  {
+   "id": "purete-thermale-micellar",
+   "brand": "Vichy",
+   "range": "Pureté Thermale",
+   "name": "Pureté Thermale Eau Micellaire Minérale Peaux Sensibles",
+   "name_en": "Pureté Thermale Mineral Micellar Water (sensitive skin)",
+   "category": "Cleanser",
+   "concerns": [
+    "Sensitive skin",
+    "Cleansing"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy mineral water",
+     "what_it_does": "Mineral-rich base of the formula."
+    },
+    {
+     "name": "Panthenol",
+     "what_it_does": "Soothing."
+    }
+   ],
+   "usp": "A powerful micellar water for sensitive skin, enriched with Vichy mineral water and soothing panthenol.",
+   "claims": [
+    "94% say skin feels soft",
+    "94% say it removes impurities (dirt, pollution)"
+   ],
+   "who_for": "Sensitive skin; face and eyes.",
+   "facts": {
+    "texture": "Micellar water",
+    "sizes": "200 ml (the page also mentions 400 ml)",
+    "refill": "No (packaging info on the page: 'non-refillable')",
+    "tested": "",
+    "how_to_use": "Apply with a cotton pad to face and eyes."
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/eaux-micellaires-et-demaquillants/peau-seche/purete-thermale-eau-micellaire-minerale-peaux-sensibles",
+   "checked": "2026-12-10",
+   "format": "Cleanser / make-up remover"
+  },
+  {
+   "id": "purete-thermale-3-in-1",
+   "brand": "Vichy",
+   "range": "Pureté Thermale",
+   "name": "Pureté Thermale Nettoyant 3 en 1 Peau Sensible",
+   "name_en": "Pureté Thermale 3-in-1 One-Step Cleanser (sensitive skin)",
+   "category": "Cleanser",
+   "concerns": [
+    "Sensitive skin",
+    "Cleansing"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals that revitalise, soothe and strengthen skin."
+    }
+   ],
+   "usp": "One step to cleanse, remove face and eye make-up, and tone, without drying sensitive skin.",
+   "claims": [
+    "Removes impurities, pollution particles and make-up",
+    "Face and eyes; no irritation; anti-drying",
+    "Skin feels toned and comfortable"
+   ],
+   "who_for": "Sensitive skin.",
+   "facts": {
+    "texture": "",
+    "sizes": "",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested",
+    "other": "Contains fragrance (listed in the ingredients)"
+   },
+   "to_verify": [
+    "texture",
+    "sizes"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-de-la-peau/eaux-micellaires-et-demaquillants/peau-seche/purete-thermale-nettoyant-peaux-sensibles-3-en-1",
+   "checked": "2026-12-10",
+   "format": "Cleanser / make-up remover"
+  },
+  {
+   "id": "capital-soleil-uv-age-daily",
+   "brand": "Vichy",
+   "range": "Capital Soleil",
+   "name": "Capital Soleil Fluide UV-Age Daily SPF 50+",
+   "name_en": "Capital Soleil UV-Age Daily SPF50+",
+   "category": "Sunscreen",
+   "concerns": [
+    "Wrinkles & firmness",
+    "Dark spots",
+    "Sun protection"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals that revitalise, soothe and strengthen skin."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Works on texture, pores, barrier and signs of ageing including pigment spots."
+    },
+    {
+     "name": "Peptides",
+     "what_it_does": "Proven anti-wrinkle efficacy."
+    },
+    {
+     "name": "Probiotic fractions",
+     "what_it_does": "Regenerate and soothe the skin."
+    }
+   ],
+   "usp": "A daily SPF50+ that doesn't just protect: it prevents and corrects signs of photo-ageing.",
+   "claims": [
+    "Prevents and corrects signs of photo-ageing",
+    "-27% dark-spot pigmentation (clinical, 43 women, 56 days)",
+    "+78% say skin looks plumper (self-assessment, 63 men and women, 8 weeks)"
+   ],
+   "who_for": "Anyone wanting daily anti-ageing sun protection (men and women).",
+   "facts": {
+    "texture": "Fluid",
+    "sizes": "40 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested",
+    "how_to_use": "Apply just before sun exposure; reapply often and generously."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-uv-age-daily",
+   "checked": "2026-12-10",
+   "format": "Sunscreen (face)"
+  },
+  {
+   "id": "capital-soleil-uv-aqua",
+   "brand": "Vichy",
+   "range": "Capital Soleil",
+   "name": "Capital Soleil UV Aqua Fluide Visage Invisible & Hydratant SPF50",
+   "name_en": "Capital Soleil UV Aqua Invisible Hydrating Fluid SPF50",
+   "category": "Sunscreen",
+   "concerns": [
+    "Sun protection",
+    "Dehydration",
+    "Sensitive skin"
+   ],
+   "ingredients": [
+    {
+     "name": "UV-Aqua technology",
+     "what_it_does": "Exclusive: high UV protection combined with long-lasting hydration."
+    },
+    {
+     "name": "Antioxidant complex (vitamin E, vitamin Cg, glycerin)",
+     "what_it_does": "Hydrating and antioxidant actives that keep skin hydrated up to 24h."
+    }
+   ],
+   "usp": "Sun protection that feels like water: invisible, ultra-fresh, 24h hydration, in a pocket format.",
+   "claims": [
+    "Very high UVA + UVB protection",
+    "Instant absorption",
+    "24h hydration (instrumental, 30 subjects)",
+    "No greasy film or white marks",
+    "Water-resistant"
+   ],
+   "who_for": "All skin types and phototypes, including sensitive skin; men and women.",
+   "facts": {
+    "texture": "Ultra-light water-like fluid, invisible finish, 'sunny' signature scent",
+    "sizes": "Pocket format",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [
+    "sizes (exact ml)"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-invisible-fluid",
+   "checked": "2026-12-10",
+   "format": "Sunscreen (face)"
+  },
+  {
+   "id": "capital-soleil-uv-clear",
+   "brand": "Vichy",
+   "range": "Capital Soleil",
+   "name": "Capital Soleil Fluide UV-Clear SPF 50+",
+   "name_en": "Capital Soleil UV-Clear SPF50+ Anti-Blemish Fluid",
+   "category": "Sunscreen",
+   "concerns": [
+    "Acne & blemishes",
+    "Oily skin & shine",
+    "Sun protection"
+   ],
+   "ingredients": [
+    {
+     "name": "Salicylic acid",
+     "what_it_does": "Exfoliates, purifies, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Works on texture, pores, barrier and signs of ageing."
+    }
+   ],
+   "usp": "An SPF50+ that also treats blemishes, so acne-prone skin gets protection and care in one step.",
+   "claims": [
+    "Anti-blemish fluid",
+    "-66 breakouts, -31 shine, -32 marks (clinical study, 34 volunteers, once a day)"
+   ],
+   "who_for": "Acne-prone, blemish-prone skin.",
+   "facts": {
+    "texture": "Fluid",
+    "sizes": "40 ml",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "units of the -66 / -31 / -32 results (shown without a % sign)",
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-uv-clear",
+   "checked": "2026-12-10",
+   "format": "Sunscreen (face)"
+  },
+  {
+   "id": "capital-soleil-tinted-dark-spot",
+   "brand": "Vichy",
+   "range": "Capital Soleil",
+   "name": "Capital Soleil Soin Anti-Taches Teinté 3-en-1 SPF 50+",
+   "name_en": "Capital Soleil 3-in-1 Tinted Anti-Dark-Spot Care SPF50+",
+   "category": "Sunscreen",
+   "concerns": [
+    "Dark spots",
+    "Sun protection"
+   ],
+   "ingredients": [
+    {
+     "name": "PhE-Resorcinol",
+     "what_it_does": "Acts on all types of sun-induced dark spots, especially age spots (lentigos)."
+    },
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "15 minerals that revitalise, soothe and strengthen skin."
+    }
+   ],
+   "usp": "3-in-1: high broad-spectrum SPF50+, an anti-spot treatment and a neutral tint for an even complexion.",
+   "claims": [
+    "Broad-spectrum UVA/UVB SPF50+",
+    "Effective against sun-induced dark spots, including age spots",
+    "Helps prevent premature ageing and hyperpigmentation",
+    "Neutral tint evens out the complexion"
+   ],
+   "who_for": "Skin prone to dark spots and age spots.",
+   "facts": {
+    "texture": "Creamy, dry touch, absorbs quickly, natural matte finish",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-visage/capital-soleil-soin-anti-taches-teinte-3-en-1-spf50",
+   "checked": "2026-12-10",
+   "format": "Sunscreen (face, tinted)"
+  },
+  {
+   "id": "capital-soleil-hydrating-water-spf50",
+   "brand": "Vichy",
+   "range": "Capital Soleil",
+   "name": "Capital Soleil Eau de Protection Solaire Hydratante SPF 50",
+   "name_en": "Capital Soleil Hydrating Sun Protection Water SPF50",
+   "category": "Sunscreen",
+   "concerns": [
+    "Sun protection",
+    "Dehydration"
+   ],
+   "ingredients": [
+    {
+     "name": "Hyaluronic acid",
+     "what_it_does": "Hydrates."
+    },
+    {
+     "name": "Mexoryl XL filter",
+     "what_it_does": "Part of the broad-spectrum UVA/UVB protection against sunburn and skin ageing."
+    },
+    {
+     "name": "Vichy mineralising thermal water",
+     "what_it_does": "Enriches the formula."
+    }
+   ],
+   "usp": "High protection in a 'revolutionary' water texture: two-phase, micro-spray, ultra-light and invisible.",
+   "claims": [
+    "High UV protection; broad-spectrum UVA/UVB",
+    "Ultra-light, ultra-fresh",
+    "No greasy feel, no stickiness, no white marks, even on tanned skin"
+   ],
+   "who_for": "Body sun protection for people who dislike heavy textures.",
+   "facts": {
+    "texture": "Two-phase water texture: shake before use; micro-spray",
+    "sizes": "200 ml spray",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested"
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-solaires/protections-solaires/protections-solaires-corps/capital-soleil-eau-de-protection-solaire-hydratante-spf50",
+   "checked": "2026-12-10",
+   "format": "Sunscreen (body)"
+  },
+  {
+   "id": "homme-hydra-mag-c",
+   "brand": "Vichy",
+   "range": "Vichy Homme",
+   "name": "Vichy Homme Crème Hydratante Anti-Fatigue Visage et Yeux Hydra Mag C+",
+   "name_en": "Vichy Homme Hydra Mag C+ Anti-Fatigue Moisturiser (face + eyes)",
+   "category": "Moisturiser",
+   "concerns": [
+    "Dullness & tired skin",
+    "Dehydration"
+   ],
+   "ingredients": [],
+   "usp": "A men's gel moisturiser for face and eyes that visibly reduces signs of fatigue.",
+   "claims": [
+    "Anti-fatigue, hydrating",
+    "Skin immediately toned (66, self-assessment, 129 men)",
+    "24h intense hydration"
+   ],
+   "who_for": "Men with sensitive skin showing fatigue: dehydration, dull tone, drawn features, dark circles and puffiness.",
+   "facts": {
+    "texture": "Gel; non-greasy, non-sticky, ultra-penetrating",
+    "sizes": "50 ml",
+    "refill": "",
+    "tested": "Hypoallergenic",
+    "other": "The name refers to magnesium + vitamin C; both appear in the ingredient list"
+   },
+   "to_verify": [
+    "ingredients (the page gives no key-ingredient explanations)",
+    "unit of the '66' result"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/hommes/cremes-pour-le-visage/peau-seche/vichy-homme-hydra-mag-c-plus-soin-hydratant-anti-fatigue-visage-plus-yeux",
+   "checked": "2026-12-10",
+   "format": "Moisturiser (men)"
+  },
+  {
+   "id": "dercos-ds-normal-oily",
+   "brand": "Dercos",
+   "range": "Dercos Anti-Dandruff",
+   "name": "Dercos Shampooing Anti-Pelliculaire DS Cheveux Normaux à Gras",
+   "name_en": "Dercos Anti-Dandruff DS Shampoo (normal to oily hair)",
+   "category": "Shampoo",
+   "concerns": [
+    "Dandruff",
+    "Sensitive or itchy scalp",
+    "Oily scalp"
+   ],
+   "ingredients": [
+    {
+     "name": "Selenium disulfide",
+     "what_it_does": "Purifying, antifungal active that acts on dandruff, itching and discomfort."
+    },
+    {
+     "name": "Salicylic acid",
+     "what_it_does": "Exfoliates oily scales, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Glycerin",
+     "what_it_does": "Restores the scalp's hydrolipidic film and keeps hair supple and shiny."
+    }
+   ],
+   "usp": "Dercos's dandruff hero with selenium disulfide: removes 100% of visible dandruff and rebalances the scalp microbiome.",
+   "claims": [
+    "Rebalances the microbiome, removes dandruff, relieves itching, soothes the scalp",
+    "100% of visible dandruff removed in 1 use (consumer test, 262 people, Italy)",
+    "3 months anti-recurrence action (clinical, 39 subjects)",
+    "95% like the texture; 88% like the fragrance"
+   ],
+   "who_for": "Oily dandruff (thick flakes) on normal to oily hair.",
+   "facts": {
+    "texture": "Creamy, fresh fragrance",
+    "sizes": "",
+    "refill": "Yes, a refill is sold on vichy.fr",
+    "tested": ""
+   },
+   "to_verify": [
+    "sizes",
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-anti-pelliculaire-ds-cheveux-normaux-a-gras",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-ds-dry",
+   "brand": "Dercos",
+   "range": "Dercos Anti-Dandruff",
+   "name": "Dercos Shampooing Anti-Pelliculaire DS Cheveux Secs",
+   "name_en": "Dercos Anti-Dandruff DS Shampoo (dry hair)",
+   "category": "Shampoo",
+   "concerns": [
+    "Dandruff",
+    "Damaged hair & breakage"
+   ],
+   "ingredients": [
+    {
+     "name": "Selenium disulfide",
+     "what_it_does": "Purifying, antifungal active that acts on dandruff, itching and discomfort."
+    },
+    {
+     "name": "Salicylic acid",
+     "what_it_does": "Exfoliates oily scales, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Glycerin",
+     "what_it_does": "Restores the scalp's hydrolipidic film and keeps hair supple and shiny."
+    }
+   ],
+   "usp": "The selenium disulfide DS formula for dry hair: removes visible dandruff while deeply nourishing the hair fibre.",
+   "claims": [
+    "100% of visible dandruff removed in 1 use (consumer test, 262 people, Italy)",
+    "3 months anti-recurrence action (clinical, 39 subjects)",
+    "95% like the texture; 88% like the fragrance",
+    "Intensely nourishes the hair fibre"
+   ],
+   "who_for": "Dry dandruff on dry hair.",
+   "facts": {
+    "texture": "Creamy, fresh fragrance",
+    "sizes": "",
+    "refill": "Yes, a refill is sold on vichy.fr",
+    "tested": ""
+   },
+   "to_verify": [
+    "sizes",
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-anti-pelliculaire-ds-pour-cheveux-secs",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-anti-dandruff-sensitive",
+   "brand": "Dercos",
+   "range": "Dercos Anti-Dandruff",
+   "name": "Dercos Shampooing Anti-Pelliculaire Cuir Chevelu Sensible",
+   "name_en": "Dercos Anti-Dandruff Shampoo (sensitive scalp)",
+   "category": "Shampoo",
+   "concerns": [
+    "Dandruff",
+    "Sensitive or itchy scalp"
+   ],
+   "ingredients": [
+    {
+     "name": "Piroctone olamine",
+     "what_it_does": "Antifungal, antibacterial and anti-inflammatory; cleanses the scalp and fights scales."
+    },
+    {
+     "name": "Salicylic acid",
+     "what_it_does": "Exfoliates scales, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Bisabolol",
+     "what_it_does": "Natural soothing active from chamomile; instantly relieves heat and discomfort."
+    }
+   ],
+   "usp": "A sulfate-free dandruff shampoo that removes flakes while instantly soothing heat, itching and irritation.",
+   "claims": [
+    "100% of visible dandruff removed (consumer test, Italy)",
+    "6 weeks anti-recurrence action (dermatologist-controlled study, 32 subjects)",
+    "Sulfate-free formula"
+   ],
+   "who_for": "Dandruff on a sensitive, reactive scalp.",
+   "facts": {
+    "texture": "Creamy, fresh fragrance",
+    "sizes": "200 ml",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-anti-pelliculaire-cuir-chevelu-sensible",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-psolution",
+   "brand": "Dercos",
+   "range": "Dercos Psolution",
+   "name": "Dercos Shampooing PSOlution",
+   "name_en": "Dercos PSOlution Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Scalp psoriasis",
+    "Sensitive or itchy scalp"
+   ],
+   "ingredients": [
+    {
+     "name": "Salicylic acid",
+     "what_it_does": "Exfoliates scales, limits bacteria and calms inflammation."
+    },
+    {
+     "name": "Urea",
+     "what_it_does": "Exfoliating, hydrating and antibacterial."
+    },
+    {
+     "name": "Piroctone olamine",
+     "what_it_does": "Antifungal, antibacterial and anti-inflammatory; fights scales."
+    }
+   ],
+   "usp": "A treatment shampoo for scalps with psoriasis that removes scales and calms itching.",
+   "claims": [
+    "Removes scales and calms itching",
+    "+30% hydration (instrumental, vs classic shampoo)",
+    "87% like the texture; 93% find it easy to rinse (50 people)"
+   ],
+   "who_for": "People with scalp psoriasis.",
+   "facts": {
+    "texture": "Creamy, fresh fragrance",
+    "sizes": "200 ml",
+    "refill": "",
+    "tested": "Hypoallergenic; tested on sensitive skin",
+    "how_to_use": "Dermatologist protocol: apply to wet hair, massage, leave 2 minutes, rinse."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-pelliculaire/dercos-shampooing-psolution",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-aminexil-regen-booster",
+   "brand": "Dercos",
+   "range": "Dercos Aminexil",
+   "name": "Dercos Aminexil Clinical R.E.G.E.N. Booster Sérum",
+   "name_en": "Dercos Aminexil Clinical R.E.G.E.N. Booster Serum",
+   "category": "Hair treatment",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [
+    {
+     "name": "Aminexil™ (1.5%)",
+     "what_it_does": "Patented molecule that slows hair loss."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Soothes the scalp."
+    },
+    {
+     "name": "Ginger",
+     "what_it_does": "Helps restore the regenerative potential of hair bulbs."
+    }
+   ],
+   "usp": "Dercos's first 'renovating' hair serum with 1.5% Aminexil: more hair, more volume, stronger fibres.",
+   "claims": [
+    "+14,000 hairs in 12 weeks (clinical, 40 women and 37 men)",
+    "+68% volume (instrumental)",
+    "Hair fibre 2x stronger (instrumental, with Energy+ shampoo)"
+   ],
+   "who_for": "Men and women with hair loss or thinning hair.",
+   "facts": {
+    "texture": "Light fluid; absorbs fast; not greasy or sticky",
+    "sizes": "90 ml, pipette",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/dercos-aminexil-clinical-r-e-g-e-n-booster",
+   "checked": "2026-12-10",
+   "format": "Hair serum"
+  },
+  {
+   "id": "dercos-aminexil-clinical5-women",
+   "brand": "Dercos",
+   "range": "Dercos Aminexil",
+   "name": "Dercos Aminexil Clinical 5 Femmes",
+   "name_en": "Dercos Aminexil Clinical 5 (women)",
+   "category": "Hair treatment",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [
+    {
+     "name": "Aminexil + 5 active ingredients",
+     "what_it_does": "Clinically proven anti-hair-loss action under dermatological control."
+    }
+   ],
+   "usp": "An anti-hair-loss vial treatment for women, combining Aminexil with 5 actives.",
+   "claims": [
+    "Anti-hair-loss efficacy",
+    "89% reduction in temporary hair loss (self-assessment, 102 people, 6 weeks)",
+    "For permanent or temporary hair loss"
+   ],
+   "who_for": "Women with hair loss linked to stress, fatigue, seasons or internal changes.",
+   "facts": {
+    "texture": "",
+    "sizes": "6 ml vials",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested",
+    "how_to_use": "Intensive: 1 vial a day for 6 weeks (dry or wet hair). Maintenance: 3 vials a week."
+   },
+   "to_verify": [
+    "names of the 5 actives (the page doesn't list them)"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-aminexil-clinical5-femme",
+   "checked": "2026-12-10",
+   "format": "Hair treatment (vials)"
+  },
+  {
+   "id": "dercos-aminexil-clinical5-men",
+   "brand": "Dercos",
+   "range": "Dercos Aminexil",
+   "name": "Dercos Aminexil Clinical 5 Hommes",
+   "name_en": "Dercos Aminexil Clinical 5 (men)",
+   "category": "Hair treatment",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [
+    {
+     "name": "Aminexil + 5 active ingredients",
+     "what_it_does": "Clinically proven anti-hair-loss action under dermatological control."
+    }
+   ],
+   "usp": "The men's version of the Aminexil vial treatment for permanent or temporary hair loss.",
+   "claims": [
+    "Anti-hair-loss efficacy",
+    "For permanent or temporary hair loss"
+   ],
+   "who_for": "Men with hair loss linked to stress, fatigue or seasons.",
+   "facts": {
+    "texture": "",
+    "sizes": "6 ml vials",
+    "refill": "",
+    "tested": "Hypoallergenic; dermatologically tested"
+   },
+   "to_verify": [
+    "names of the 5 actives",
+    "clinical results (none readable on the page)"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-aminexil-clinical5-homme",
+   "checked": "2026-12-10",
+   "format": "Hair treatment (vials)"
+  },
+  {
+   "id": "dercos-energy-plus-shampoo",
+   "brand": "Dercos",
+   "range": "Dercos Aminexil",
+   "name": "Dercos Shampooing Énergisant Anti-Chute (Energy+)",
+   "name_en": "Dercos Energy+ Stimulating Anti-Hair-Loss Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Hair loss & thinning",
+    "Damaged hair & breakage"
+   ],
+   "ingredients": [
+    {
+     "name": "Aminexil™",
+     "what_it_does": "Patented molecule that slows hair loss."
+    },
+    {
+     "name": "Niacinamide",
+     "what_it_does": "Anti-inflammatory and antioxidant; helps soothe the scalp."
+    },
+    {
+     "name": "Panthenol",
+     "what_it_does": "Hydrates and repairs; improves elasticity, shine and strength."
+    }
+   ],
+   "usp": "An Aminexil shampoo that reduces hair fall and makes hair stronger; the first step of the anti-hair-loss routine.",
+   "claims": [
+    "Reduces hair loss; stronger, more resistant hair",
+    "78% see stronger hair; 76% find hair revitalised (154 users, 3 weeks)"
+   ],
+   "who_for": "People losing more hair than usual (over ~100 hairs a day).",
+   "facts": {
+    "texture": "Creamy, fresh fragrance",
+    "sizes": "",
+    "refill": "An anti-hair-loss shampoo eco-refill is sold on vichy.fr",
+    "tested": ""
+   },
+   "to_verify": [
+    "sizes",
+    "tested",
+    "that the eco-refill is for this exact shampoo"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/anti-chute/dercos-shampooing-energisant",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-densi-solutions-concentrate",
+   "brand": "Dercos",
+   "range": "Dercos Densi-Solutions",
+   "name": "Dercos Densi-Solutions Concentré Créateur de Masse Capillaire",
+   "name_en": "Dercos Densi-Solutions Hair Mass Recreating Concentrate",
+   "category": "Hair treatment",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [
+    {
+     "name": "Resveratrol",
+     "what_it_does": "Antioxidant."
+    },
+    {
+     "name": "Stemoxydine",
+     "what_it_does": "Densifying active; helps multiply the number of hairs."
+    },
+    {
+     "name": "Styling agent",
+     "what_it_does": "Gives hold and boosts volume from the roots."
+    }
+   ],
+   "usp": "A scalp concentrate to rebuild 'hair mass' (number, thickness and strength of hairs) for fine, sparse hair.",
+   "claims": [
+    "Increases hair density",
+    "96% say hair is redensified; 91% more resistant; 88% denser; 91% root volume (148 women, 6 weeks, full range)"
+   ],
+   "who_for": "Fine, thinning hair that has lost density.",
+   "facts": {
+    "texture": "Spray",
+    "sizes": "100 ml",
+    "refill": "",
+    "tested": "Dermatologically tested",
+    "how_to_use": "On damp or dry hair: 5 pumps per section at the roots, then massage."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/dercos---densi-solutions---hair-mass-recreating-concentrate---thinning-and-sparse-hair",
+   "checked": "2026-12-10",
+   "format": "Hair treatment (leave-in)"
+  },
+  {
+   "id": "dercos-densi-solutions-shampoo",
+   "brand": "Dercos",
+   "range": "Dercos Densi-Solutions",
+   "name": "Dercos Densi-Solutions Shampooing Épaisseur",
+   "name_en": "Dercos Densi-Solutions Thickening Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [
+    {
+     "name": "Rhamnose",
+     "what_it_does": "Plant sugar that stimulates collagen and elastin in the scalp, strengthening the hair's structure."
+    },
+    {
+     "name": "Filoxane",
+     "what_it_does": "Densifying molecule that coats the fibre to increase its diameter for volume and thickness."
+    },
+    {
+     "name": "Vitamin E",
+     "what_it_does": "Antioxidant that protects hair and scalp from oxidative stress."
+    },
+    {
+     "name": "Piroctone olamine",
+     "what_it_does": "Antifungal and anti-inflammatory; keeps the scalp clean."
+    }
+   ],
+   "usp": "A thickening shampoo for thinned, weakened hair: more volume, thickness and strength from the first wash.",
+   "claims": [
+    "+40% volume from the first application (clinical, 79 women)",
+    "96% find hair thicker; 91% more volume; 91% more resistant"
+   ],
+   "who_for": "Fine, thinning, weakened hair.",
+   "facts": {
+    "texture": "Light, with a creamy lather",
+    "sizes": "250 ml",
+    "refill": "",
+    "tested": ""
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/chute-des-cheveux/dercos-densi-solutions-shampooing-densifiant",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-neogenic-shampoo",
+   "brand": "Dercos",
+   "range": "Dercos Neogenic",
+   "name": "Dercos Neogenic Shampooing Redensifiant",
+   "name_en": "Dercos Neogenic Redensifying Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Hair loss & thinning"
+   ],
+   "ingredients": [],
+   "usp": "The companion shampoo to Neogenic treatments: hair looks visibly thicker and denser, with instant, lasting volume.",
+   "claims": [
+    "Visibly denser hair and lasting volume",
+    "Instant volume"
+   ],
+   "who_for": "Fine, sparse hair.",
+   "facts": {
+    "texture": "",
+    "sizes": "",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [
+    "ingredients",
+    "sizes",
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-shampooing-redensifiant-neogenic",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-kera-solutions-shampoo",
+   "brand": "Dercos",
+   "range": "Dercos Kera-Solutions",
+   "name": "Dercos Kera-Solutions Shampooing Reconstituant",
+   "name_en": "Dercos Kera-Solutions Resurfacing Shampoo (damaged hair)",
+   "category": "Shampoo",
+   "concerns": [
+    "Damaged hair & breakage"
+   ],
+   "ingredients": [
+    {
+     "name": "Pro-keratin complex (2%)",
+     "what_it_does": "Micro-filling formula that nourishes and repairs without weighing hair down."
+    }
+   ],
+   "usp": "Repairs over-stressed, damaged hair while respecting a sensitive scalp.",
+   "claims": [
+    "Repairs over-stressed, damaged hair",
+    "60% less damage (instrumental, surface damage, with the mask)",
+    "Recommended by dermatologists"
+   ],
+   "who_for": "Hair damaged by time, UV, heat, brushing or chemical treatments.",
+   "facts": {
+    "texture": "",
+    "sizes": "250 ml",
+    "refill": "",
+    "tested": "Dermatologically tested"
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-shampooing-reconstituant-kera-solutions",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-kera-solutions-mask",
+   "brand": "Dercos",
+   "range": "Dercos Kera-Solutions",
+   "name": "Dercos Kera-Solutions Masque Réparateur 2 min",
+   "name_en": "Dercos Kera-Solutions 2-Minute Repair Mask",
+   "category": "Hair mask",
+   "concerns": [
+    "Damaged hair & breakage"
+   ],
+   "ingredients": [
+    {
+     "name": "Pro-keratin complex (4%)",
+     "what_it_does": "Micro-filling formula that nourishes and repairs."
+    },
+    {
+     "name": "Pro-vitamin B5",
+     "what_it_does": "Part of the repairing formula: hair detangles easily and is softer and shinier."
+    }
+   ],
+   "usp": "A 2-minute mask that nourishes and repairs damaged hair without weighing it down.",
+   "claims": [
+    "Nourishes and repairs without weighing hair down",
+    "60 less breakage (instrumental, with the shampoo)",
+    "Softer, shinier, easier to detangle",
+    "Recommended by dermatologists"
+   ],
+   "who_for": "Damaged, over-stressed hair.",
+   "facts": {
+    "texture": "",
+    "sizes": "200 ml",
+    "refill": "",
+    "tested": "Dermatologically tested",
+    "how_to_use": "On lengths after shampoo; leave 2 minutes; rinse."
+   },
+   "to_verify": [
+    "unit of the '60 less breakage' result",
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/masques-cheveux/dercos-kera-solutions-masque-reparateur-2min",
+   "checked": "2026-12-10",
+   "format": "Hair mask"
+  },
+  {
+   "id": "dercos-ultra-soothing-dry",
+   "brand": "Dercos",
+   "range": "Dercos Ultra-Soothing",
+   "name": "Dercos Shampooing Ultra-Apaisant Cheveux Secs ou Colorés",
+   "name_en": "Dercos Ultra-Soothing Shampoo (dry or coloured hair)",
+   "category": "Shampoo",
+   "concerns": [
+    "Sensitive or itchy scalp"
+   ],
+   "ingredients": [],
+   "usp": "Instantly soothes a sensitive scalp and reduces itching for 48 hours of comfort.",
+   "claims": [
+    "Soothes itching, tingling and burning sensations",
+    "48h comfort",
+    "65% reduction in scalp discomfort (clinical, 37 people, 3 weeks)"
+   ],
+   "who_for": "Sensitive scalp with dry or coloured hair.",
+   "facts": {
+    "texture": "",
+    "sizes": "200 ml",
+    "refill": "",
+    "tested": "Hypoallergenic",
+    "how_to_use": "On wet hair, massage, leave 1 minute, rinse."
+   },
+   "to_verify": [
+    "ingredients",
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/dercos-shampooing-ultra-apaisant-cuirs-chevelus-sensibles-et-cheveux-secs",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-mineral-soft-shampoo",
+   "brand": "Dercos",
+   "range": "Dercos Minéral Doux",
+   "name": "Dercos Minéral Doux Shampooing Fortifiant",
+   "name_en": "Dercos Mineral Soft Fortifying Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Damaged hair & breakage",
+    "Everyday hair care"
+   ],
+   "ingredients": [
+    {
+     "name": "Vichy Volcanic Water",
+     "what_it_does": "Rich in rare minerals; hair is healthier and lastingly strengthened."
+    }
+   ],
+   "usp": "A gentle, silicone-free daily shampoo for stronger, shinier hair from root to tip.",
+   "claims": [
+    "Stronger, shinier hair from root to tip",
+    "Gentle formula for daily use",
+    "Silicone-free for a natural feel"
+   ],
+   "who_for": "All hair weakened by colouring, brushing and heat; daily use.",
+   "facts": {
+    "texture": "",
+    "sizes": "400 ml",
+    "refill": "",
+    "tested": "Hypoallergenic"
+   },
+   "to_verify": [
+    "texture"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/dercos-mineral-doux-shampooing-doux-fortifiant",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-sebo-corrector",
+   "brand": "Dercos",
+   "range": "Dercos Oil Control",
+   "name": "Dercos Shampooing Sébo-Correcteur",
+   "name_en": "Dercos Oil Control Shampoo",
+   "category": "Shampoo",
+   "concerns": [
+    "Oily scalp"
+   ],
+   "ingredients": [
+    {
+     "name": "Zinc PCA",
+     "what_it_does": "Helps regulate sebum production."
+    },
+    {
+     "name": "Silica",
+     "what_it_does": "Helps absorb excess sebum."
+    }
+   ],
+   "usp": "Removes excess sebum without drying the scalp or hair.",
+   "claims": [
+    "Instantly removes 71% of sebum and pollution particles (instrumental)",
+    "Long-lasting clean scalp and light hair feel (41 people, 4 weeks)",
+    "Does not dry scalp or hair"
+   ],
+   "who_for": "Oily scalp and hair.",
+   "facts": {
+    "texture": "Gel that lathers and rinses easily",
+    "sizes": "200 ml",
+    "refill": "",
+    "tested": "Hypoallergenic",
+    "how_to_use": "On wet hair, massage, leave 1 minute, rinse."
+   },
+   "to_verify": [],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/shampooings/demangeaisons-du-cuir-chevelu/shampooing-sebo-correcteur",
+   "checked": "2026-12-10",
+   "format": "Shampoo"
+  },
+  {
+   "id": "dercos-collagen-17-filler",
+   "brand": "Dercos",
+   "range": "Dercos Collagen 17",
+   "name": "Dercos Pré-Shampooing Ultra-Réparateur Collagen 17 Filler",
+   "name_en": "Dercos Collagen 17 Filler Ultra-Repairing Pre-Shampoo",
+   "category": "Hair treatment",
+   "concerns": [
+    "Damaged hair & breakage"
+   ],
+   "ingredients": [
+    {
+     "name": "Pro-collagen complex",
+     "what_it_does": "Pro-collagen peptides stimulate collagen production to fight hair fragility."
+    },
+    {
+     "name": "Citric acid",
+     "what_it_does": "Purifies and revitalises; helps smooth the fibre and restore optimal hair pH."
+    }
+   ],
+   "usp": "A pre-shampoo that strengthens the hair's inner structure: '5 years of damage repaired in 1 use'.",
+   "claims": [
+    "5 years of damage repaired in 1 use (surface damage, instrumental, routine)",
+    "Hair 10x stronger (instrumental, routine)",
+    "+53% volume (instrumental)",
+    "Reduces breakage"
+   ],
+   "who_for": "Fragile hair prone to breakage.",
+   "facts": {
+    "texture": "Clear gel",
+    "sizes": "150 ml",
+    "refill": "",
+    "tested": "",
+    "other": "Part of a Collagen 17 routine with shampoo and conditioner"
+   },
+   "to_verify": [
+    "tested"
+   ],
+   "source": "https://www.vichy.fr/tous-les-produits/soins-capillaires/traitements-capillaires/chute-des-cheveux/collagen-17-treatment",
+   "checked": "2026-12-10",
+   "format": "Hair treatment (pre-shampoo)"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Library · Ignite</title>
+  <meta name="description" content="A quick reference to Vichy and Dercos products: ranges, key ingredients, USPs and claims, from official pages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="lib-page">
+  <a class="skip" href="#library">Skip to content</a>
+
+  <div class="announce"><span>Product Library</span></div>
+
+  <header class="header" id="top">
+    <div class="header__inner">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <nav class="nav nav--left" aria-label="Primary">
+        <a href="index.html#brief">Trends</a>
+        <a href="index.html#posts">Posts</a>
+        <a href="index.html#working">What works</a>
+        <a href="index.html#news">News</a>
+        <a href="index.html#learn">Learning</a>
+        <a href="library.html" aria-current="page">Products</a>
+      </nav>
+      <a class="wordmark" href="index.html" aria-label="Ignite home">
+        <span class="wordmark__main">IGNITE</span>
+      </a>
+      <div class="header__tools"></div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="index.html#brief">Trends &amp; what to do</a><a href="index.html#posts">Competitor posts</a><a href="index.html#working">What's working</a>
+    <a href="index.html#news">In the news</a><a href="index.html#learn">Learning</a><a href="library.html">Product Library</a>
+  </div>
+
+  <main id="library">
+    <section class="section lib-hero">
+      <p class="eyebrow">Product Library</p>
+      <h1 class="serif-title lib-hero__title">Vichy and Dercos, product by product</h1>
+      <p class="lib-hero__text">A quick reference for the team: what each product is, who it's for, its key ingredients, its USP and how the brand talks about it. Everything comes from the official vichy.fr product pages, written in plain English.</p>
+      <p class="lib-hero__meta" id="libMeta"></p>
+    </section>
+
+    <section class="section section--soft lib">
+      <div class="lib__controls">
+        <label class="lib__search">
+          <span class="visually-hidden">Search products</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="libSearch" placeholder="Search a product, range, ingredient or concern, e.g. niacinamide, dandruff" autocomplete="off" />
+        </label>
+        <div class="lib__filters">
+          <div class="lib__filter"><span class="filterbar__label">Brand</span><div class="chip-row chip-row--tight" id="fBrand"></div></div>
+          <div class="lib__filter"><span class="filterbar__label">Range</span><div class="chip-row chip-row--tight" id="fRange"></div></div>
+          <div class="lib__filter"><span class="filterbar__label">Category</span><div class="chip-row chip-row--tight" id="fCategory"></div></div>
+          <div class="lib__filter"><span class="filterbar__label">Concern</span><div class="chip-row chip-row--tight" id="fConcern"></div></div>
+        </div>
+        <p class="lib__count"><span id="libCount"></span> <button class="link-btn" id="libClear" hidden>Clear filters</button></p>
+      </div>
+      <div class="lib__grid" id="libGrid"></div>
+    </section>
+
+    <section class="section lib-note">
+      <p class="muted small">Information is taken from the official Vichy France product pages (vichy.fr) on the date shown on each product. Claims and results are summarised in English and come with the test details the page gives. Anything that couldn't be confirmed on the page is marked <span class="lib-verify">[TO VERIFY]</span>. Check the source page before using a claim externally. No official images or logos are used.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">IGNITE</p>
+        <p class="muted small">An independent project by Mehul.</p>
+      </div>
+      <div>
+        <p class="footer__head">Pages</p>
+        <a href="index.html">Home</a><a href="index.html#news">In the news</a><a href="index.html#learn">Learning</a><a href="library.html">Product Library</a>
+      </div>
+    </div>
+    <p class="footer__legal">Ignite is an independent project. It isn't affiliated with or endorsed by Vichy Laboratoires, L'Oréal or any brand shown. Brand and product names belong to their owners. Product information comes from public official pages.</p>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer drawer--wide" id="drawer" aria-hidden="true" aria-label="Product details">
+    <div class="drawer__head">
+      <span class="eyebrow" id="drawerEyebrow">Product</span>
+      <button class="icon-btn" id="drawerClose" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+  </aside>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script src="js/library.js"></script>
+</body>
+</html>
