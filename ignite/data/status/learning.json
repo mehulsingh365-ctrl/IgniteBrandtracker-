@@ -2,8 +2,8 @@
  "source": "Learning feed",
  "engine": "cloud",
  "schedule": "Every 3 hours",
- "last_run": "2026-12-12T06:04:46Z",
+ "last_run": "2026-12-12T22:39:19Z",
  "ok": true,
  "items": 400,
- "message": "153 new articles (trade press 5, Bing 0, Google News 148). Sources answering: trade press 3/4, Bing 8/8, Google 20/20"
+ "message": "156 new articles (trade press 0, Bing 3, Google News 153). Sources answering: trade press 2/4, Bing 8/8, Google 20/20"
 }
