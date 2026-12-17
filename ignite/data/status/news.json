@@ -2,8 +2,8 @@
  "source": "News",
  "engine": "cloud",
  "schedule": "Every hour",
- "last_run": "2026-12-16T19:12:51Z",
+ "last_run": "2026-12-17T01:11:03Z",
  "ok": true,
  "items": 223,
- "message": "9 new articles (6 Google News, 3 Bing and trade press). Sources answering: Google 36/36, Bing 16/16, trade press 2/4"
+ "message": "2 new articles (2 Google News, 0 Bing and trade press). Sources answering: Google 36/36, Bing 16/16, trade press 2/4"
 }
