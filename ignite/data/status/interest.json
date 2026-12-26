@@ -2,8 +2,8 @@
  "source": "Brand interest (Wikipedia)",
  "engine": "cloud",
  "schedule": "Once a day",
- "last_run": "2026-12-25T11:38:38Z",
+ "last_run": "2026-12-26T11:04:49Z",
  "ok": true,
- "items": 574,
+ "items": 575,
  "message": "5 of 8 brands found on Wikipedia; 22 weeks of history; no page for La Roche-Posay, Klorane, The Ordinary"
 }
