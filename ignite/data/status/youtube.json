@@ -2,8 +2,8 @@
  "source": "YouTube",
  "engine": "cloud",
  "schedule": "Every hour",
- "last_run": "2026-12-30T01:54:02Z",
+ "last_run": "2026-12-30T09:25:56Z",
  "ok": true,
- "items": 59,
- "message": "Refreshed 59 videos from 7 brands; no YouTube channel tracked yet for Bioderma"
+ "items": 60,
+ "message": "Refreshed 60 videos from 7 brands; no YouTube channel tracked yet for Bioderma"
 }
