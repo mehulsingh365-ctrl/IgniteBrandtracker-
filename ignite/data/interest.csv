@@ -1,8 +1,4 @@
 date,brand,views
-2026-09-03,Bioderma,30
-2026-09-03,CeraVe,216
-2026-09-03,Eucerin,67
-2026-09-03,Vichy,10
 2026-09-04,Bioderma,33
 2026-09-04,CeraVe,245
 2026-09-04,Eucerin,102
@@ -580,3 +576,8 @@ date,brand,views
 2026-12-31,CeraVe,154
 2026-12-31,Eucerin,43
 2026-12-31,Vichy,10
+2027-01-01,Avène,2
+2027-01-01,Bioderma,18
+2027-01-01,CeraVe,152
+2027-01-01,Eucerin,37
+2027-01-01,Vichy,6
